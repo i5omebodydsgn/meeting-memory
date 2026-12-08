@@ -1,0 +1,68 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_2b2e7eaf",
+  "calendar_event_id": "evt-3S5D07",
+  "title": "Sales team weekly",
+  "started_at": "2025-02-18T10:00:00+01:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Oliver Grant",
+    "email": "oliver.grant@quillfield.io"
+  },
+  "invitees": [
+    "oliver.grant@quillfield.io",
+    "maria.santos@quillfield.io",
+    "leo.brandt@quillfield.io",
+    "sam.okafor@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Leo Brandt",
+      "email": "leo.brandt@quillfield.io"
+    },
+    {
+      "display_name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 4,
+      "text": "Morning, all. Quick round on the week."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 203.6,
+      "text": "Acme's CFO pushed back on fifteen percent; she mentioned Cargolytics at twenty-five."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 479.9,
+      "text": "Expected. Don't go below fifteen without talking to me."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 701.4,
+      "text": "I'm finishing the handover notes for Acme this week."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 922.9,
+      "text": "I have three demos this week, all small teams."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1144.4,
+      "text": "Good. Maria, keep me posted on Acme."
+    }
+  ]
+}

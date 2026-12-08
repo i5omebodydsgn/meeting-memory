@@ -1,0 +1,78 @@
+{
+  "id": "no_a1cde2fe",
+  "meeting_title": "Acme pilot kickoff",
+  "start_local": "2024-05-21 14:01",
+  "tz_offset": "+02:00",
+  "length_min": 39,
+  "host_email": "ana.kowalska@quillfield.io",
+  "attendees": [
+    {
+      "name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "name": "Jonas Weber",
+      "email": "jonas.weber@acme.com"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Ana Kowalska"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:01:39",
+      "text": "Hi everyone. My goal is simple: get the Hamburg team planning routes in the tool within two weeks."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:50",
+      "text": "Great. To confirm the commercial side: for the pilot we agreed on a flat fee of 2000 euros a month for three months."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:08:47",
+      "text": "Correct and that covers up to forty [inaudible] in the Hamburg region."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:11:05",
+      "text": "If the pilot works, we will need a volume price for the full rollout, around three hundred seats."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:14:17",
+      "text": "Understood. We'll prepare a volume offer before the pilot review."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:16:16",
+      "text": "SSO is set up on our side. We tested the login with five users yesterday."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:18:59",
+      "text": "Perfect. I'll run two training sessions next week, one for dispatchers and one for team leads."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:21:53",
+      "text": "What does success look like for you at the end of the pilot?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:24:20",
+      "text": "Daily use above seventy percent and at least ten percent less time spent on planning."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:27:05",
+      "text": "Those are the same numbers our CFO will look at."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:29:04",
+      "text": "Then I'll send you a weekly usage report, so [inaudible] are no surprises."
+    }
+  ]
+}

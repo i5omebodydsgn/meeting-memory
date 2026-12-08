@@ -1,0 +1,10 @@
+Tom Becker: Hi Chris, thanks for applying for the Senior Backend Engineer role. Tell me a bit about yourself.
+Chris Doyle: Sure. I spent four years at Acme as a backend engineer on their routing platform.
+Tom Becker: Interesting, Acme is one of our customers. What did you work on there?
+Chris Doyle: Mostly the service that assigns deliveries to drivers, in Go and Postgres.
+Chris Doyle: At Acme, procurement squeezed every vendor on price — I saw that from the inside.
+Tom Becker: Good to know. What are you looking for in your next role?
+Chris Doyle: A smaller company where engineers talk to customers.
+Tom Becker: And what are your salary expectations?
+Chris Doyle: Around ninety-five thousand euros a year.
+Tom Becker: That's within our range. The next step is a technical interview with Ben and Erik.

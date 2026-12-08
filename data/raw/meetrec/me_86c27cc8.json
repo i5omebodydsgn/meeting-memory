@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_86c27cc8",
+  "calendar_event_id": "evt-7A3F27",
+  "title": "Final interview — Nadia Haddad",
+  "started_at": "2025-05-27T15:00:00+02:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "David Chen",
+    "email": "david.chen@quillfield.io"
+  },
+  "invitees": [
+    "david.chen@quillfield.io",
+    "priyanka.rao@quillfield.io",
+    "nadia.haddad@outlook.com"
+  ],
+  "participants": [
+    {
+      "display_name": "David Chen",
+      "email": "david.chen@quillfield.io"
+    },
+    {
+      "display_name": "Priyanka Rao",
+      "email": "priyanka.rao@quillfield.io"
+    },
+    {
+      "display_name": "Nadia Haddad",
+      "email": "nadia.haddad@outlook.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "David Chen",
+      "start_sec": 4,
+      "text": "Thanks for joining, Nadia. This is our final conversation, and I want it to be relaxed."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 213.2,
+      "text": "Thank you, David. I am glad to be here."
+    },
+    {
+      "speaker": "Priyanka Rao",
+      "start_sec": 345.8,
+      "text": "Let's start with the team. We have six engineers, and we work in small groups."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 544.1,
+      "text": "That sounds good. How do you make decisions?"
+    },
+    {
+      "speaker": "David Chen",
+      "start_sec": 665.7,
+      "text": "We write short design notes and discuss them in a weekly meeting."
+    },
+    {
+      "speaker": "Priyanka Rao",
+      "start_sec": 831.1,
+      "text": "Our values are simple. We are honest, we keep things small and we help each other."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 1040.3,
+      "text": "I like that. What does growth look like here?"
+    },
+    {
+      "speaker": "Priyanka Rao",
+      "start_sec": 1172.9,
+      "text": "Each person has a growth plan, and we review it every quarter."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 1338.4,
+      "text": "I would like to know about the analytics module. Is that where I would work?"
+    },
+    {
+      "speaker": "David Chen",
+      "start_sec": 1536.6,
+      "text": "Yes. The plan is a beta by September, and you would own the data pipeline for it."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 1756.8,
+      "text": "That is exactly the work I want to do."
+    },
+    {
+      "speaker": "David Chen",
+      "start_sec": 1889.4,
+      "text": "Great. We will give you a decision by the end of the week."
+    },
+    {
+      "speaker": "Nadia Haddad",
+      "start_sec": 2065.7,
+      "text": "Thank you both. This was very helpful."
+    }
+  ]
+}

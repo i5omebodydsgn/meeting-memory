@@ -1,0 +1,12 @@
+Sam Okafor: Thanks for joining, everyone. Today we cover SSO, audit logs and where your data is stored.
+Leo Brandt: Sarah, you asked for this session after the first call, so please steer it.
+Sarah Lin: Thanks, Leo. Our security lead should be on the line any minute.
+Owen Shaw: Owen here, from security. Sorry, I'm on my phone.
+Sam Okafor: No problem, Owen. Let's start with SSO. We support SAML and OIDC, and it works with Okta and Azure AD.
+Owen Shaw: Good. Can we get audit logs for every route change and every login?
+Sam Okafor: Yes. Logs are kept for 12 months and you can export them to your own tools.
+Owen Shaw: And where is the data stored?
+Sam Okafor: EU data is in Frankfurt. A UK region is on the roadmap, but there is no date yet.
+Sarah Lin: Price is not the issue for us. Data residency is.
+Leo Brandt: Understood. I will take that back to our product team and come back to you.
+Owen Shaw: Please do. Until there is a UK region, we cannot move forward.

@@ -1,0 +1,93 @@
+{
+  "id": "no_ce27e1ff",
+  "meeting_title": "Nadia Haddad — technical interview",
+  "start_local": "2025-05-20 11:00",
+  "tz_offset": "+02:00",
+  "length_min": 60,
+  "host_email": "priyanka.rao@quillfield.io",
+  "attendees": [
+    {
+      "name": "Priyanka Rao",
+      "email": "priyanka.rao@quillfield.io"
+    },
+    {
+      "name": "Ben Carter",
+      "email": "ben.carter@quillfield.io"
+    },
+    {
+      "name": "Nadia Haddad",
+      "email": "nadia.haddad@outlook.com"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Priyanka Rao",
+    "Speaker 3": "Ben Carter"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Thanks for joining, Nadia. We will talk about data pipelines and then debug a slow query."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:20",
+      "text": "Sounds good. I am happy to start."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:06:47",
+      "text": "Tell us about a pipeline you built recently."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:09:16",
+      "text": "I built a pipeline for order events. It reads from a queue, cleans the data and writes to a warehouse every five minutes."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:15:06",
+      "text": "How did you handle bad records?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:17:33",
+      "text": "I sent them to a separate table with the error reason, so the team could fix them later."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:22:16",
+      "text": "Good. Here is a slow query. It takes 40 seconds on a table of ten million rows."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:26:46",
+      "text": "I would check the query plan first. I think there is a missing index on the date column."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:31:29",
+      "text": "Correct. What else would you look at?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:33:56",
+      "text": "I would check for a join that returns too many rows, and I would add a limit when testing."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:38:52",
+      "text": "Great. Do you have questions for us?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:41:19",
+      "text": "Yes. How does on-call work on your team?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:43:48",
+      "text": "We rotate weekly, with two people at a time, and we do not page at night for small issues."
+    }
+  ]
+}

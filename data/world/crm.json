@@ -1,0 +1,47 @@
+{
+  "accounts": [
+    {
+      "id": "acme",
+      "name": "Acme",
+      "domains": ["acme.com", "acme-group.de"],
+      "owner": "maria",
+      "contacts": [
+        { "name": "Jonas Weber", "email": "jonas.weber@acme.com", "title": "Head of Operations" },
+        { "name": "Mark O'Brien", "email": "mark.obrien@acme.com", "title": "IT Lead" },
+        { "name": "Priya Nair", "email": "priya.nair@acme.com", "title": "CFO" },
+        { "name": "Lena Fischer", "email": "lena.fischer@acme-group.de", "title": "Procurement Manager" },
+        { "name": "Martin Hale", "email": "martin.hale@acme.com", "title": "CEO" },
+        { "name": "Dan Kowal", "email": "dan.kowal.consulting@gmail.com", "title": "External consultant for Acme" }
+      ]
+    },
+    {
+      "id": "kestrel",
+      "name": "Kestrel Bank",
+      "domains": ["kestrelbank.co.uk"],
+      "owner": "maria",
+      "contacts": [
+        { "name": "Sarah Lin", "email": "sarah.lin@kestrelbank.co.uk", "title": "Head of Digital" },
+        { "name": "Owen Shaw", "email": "owen.shaw@kestrelbank.co.uk", "title": "Security Officer" }
+      ]
+    },
+    {
+      "id": "novatek",
+      "name": "Novatek Retail",
+      "domains": ["novatek-retail.pl"],
+      "owner": "maria",
+      "contacts": [
+        { "name": "Piotr Zielinski", "email": "piotr.zielinski@novatek-retail.pl", "title": "COO" }
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor & Pine",
+      "domains": ["harborandpine.com"],
+      "owner": "ana",
+      "contacts": [
+        { "name": "Grace Liu", "email": "grace@harborandpine.com", "title": "Operations Lead" }
+      ]
+    }
+  ],
+  "freeEmailDomains": ["gmail.com", "outlook.com", "yahoo.com", "icloud.com", "web.de", "hotmail.com"]
+}

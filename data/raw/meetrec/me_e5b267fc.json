@@ -1,0 +1,103 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_e5b267fc",
+  "calendar_event_id": "evt-9K3X15",
+  "title": "Novatek Retail — renewal risk",
+  "started_at": "2026-05-06T14:00:00+02:00",
+  "duration_sec": 2100,
+  "owner": {
+    "name": "Ana Kowalska",
+    "email": "ana.kowalska@quillfield.io"
+  },
+  "invitees": [
+    "ana.kowalska@quillfield.io",
+    "maria.santos@quillfield.io",
+    "piotr.zielinski@novatek-retail.pl"
+  ],
+  "participants": [
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Piotr Zielinski",
+      "email": "piotr.zielinski@novatek-retail.pl"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 4,
+      "text": "Thanks for joining, Piotr. We want to talk about your renewal and how the team uses Quillfield."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 165.4,
+      "text": "Thanks. I will be direct."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 253,
+      "text": "Your price went up twelve percent this year. Cargolytics is offering us a better deal."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 398.4,
+      "text": "I understand. The first-year discount has ended, and that is why the price changed."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 535.8,
+      "text": "The reason does not help my budget."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 623.4,
+      "text": "Here is what I can offer. We can give you an eight percent loyalty discount for a two-year renewal."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 800.9,
+      "text": "Eight is not much against what the other vendor is saying."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 914.2,
+      "text": "Let me share some usage numbers. 40 of your 50 seats are used every week."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 1059.5,
+      "text": "That is better than I expected."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1147.1,
+      "text": "Your planners also cut average route time since the start, and Cargolytics would need a new rollout."
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 1308.6,
+      "text": "Fair point. Switching has a cost for us too."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1405.8,
+      "text": "Take the time you need. When do you need to decide?"
+    },
+    {
+      "speaker": "Piotr Zielinski",
+      "start_sec": 1519.1,
+      "text": "I will decide by the end of May."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1608.3,
+      "text": "Good. I will send the offer in writing today."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_47cfa5a0",
+  "calendar_event_id": "evt-9K3X14",
+  "title": "Kestrel Bank — QBR",
+  "started_at": "2026-07-14T11:00:00+02:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Maria Santos",
+    "email": "maria.santos@quillfield.io"
+  },
+  "invitees": [
+    "maria.santos@quillfield.io",
+    "ana.kowalska@quillfield.io",
+    "sarah.lin@kestrelbank.co.uk",
+    "owen.shaw@kestrelbank.co.uk"
+  ],
+  "participants": [
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "display_name": "Sarah Lin",
+      "email": "sarah.lin@kestrelbank.co.uk"
+    },
+    {
+      "display_name": "Owen Shaw",
+      "email": "owen.shaw@kestrelbank.co.uk"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 4,
+      "text": "Thanks for joining, everyone. Ana will start with the usage review."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 105.7,
+      "text": "Thanks, Maria. Your planners are very active. Almost every seat is used each week."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 228.9,
+      "text": "That matches what we see. The teams like the new route view."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 337.8,
+      "text": "Support tickets are down, and the average response time is under two hours."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 453.9,
+      "text": "Good. We would like to add two more departments, about 60 seats."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 562.8,
+      "text": "That is great news."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 641.4,
+      "text": "The new departments get the same per-seat price as your current contract."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 750.3,
+      "text": "Thank you. That makes the decision easy for our finance team."
+    },
+    {
+      "speaker": "Owen Shaw",
+      "start_sec": 852,
+      "text": "One more point from security. Our UK data audit passed, so we are comfortable with the setup."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 996.8,
+      "text": "Congratulations. That is good to hear."
+    },
+    {
+      "speaker": "Owen Shaw",
+      "start_sec": 1075.5,
+      "text": "Please send us the updated list of sub-processors before the new teams start."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1191.5,
+      "text": "I will send that today and plan onboarding for the new teams."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 1300.4,
+      "text": "Perfect. Let's aim to start next month."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1379,
+      "text": "I will send the order form this week."
+    }
+  ]
+}

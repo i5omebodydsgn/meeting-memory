@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_5ad742f8",
+  "calendar_event_id": "evt-2C8H10",
+  "title": "Felix Wagner — sales pitch exercise",
+  "started_at": "2025-12-10T14:00:00+01:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "Oliver Grant",
+    "email": "oliver.grant@quillfield.io"
+  },
+  "invitees": [
+    "oliver.grant@quillfield.io",
+    "maria.santos@quillfield.io",
+    "felix.wagner@web.de"
+  ],
+  "participants": [
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Felix Wagner",
+      "email": "felix.wagner@web.de"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 4,
+      "text": "Thanks for joining, Felix. I will play the COO of Brightway Freight. Maria will watch and ask questions."
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 215.5,
+      "text": "Great. Let's begin."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 324.9,
+      "text": "I will be honest. I have seen many route tools, and they all promise savings. Why should I talk to you?"
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 566.4,
+      "text": "Fair question. Can I ask how you plan routes today?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 697.8,
+      "text": "Mostly in spreadsheets, and my dispatchers fix the problems by hand."
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 839.2,
+      "text": "How many hours per week does that take?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 950.6,
+      "text": "Maybe sixty hours across the team."
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 1060,
+      "text": "Then even a small saving pays back quickly. We could test it on one depot first."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1251.4,
+      "text": "Your price looks too high for a company my size."
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 1382.8,
+      "text": "I understand. Let's compare it with those sixty hours and the fuel you waste on bad routes. Then we can look at a smaller start."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1664.5,
+      "text": "Okay, that is a reasonable answer."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1773.8,
+      "text": "Felix, how do you forecast your deals?"
+    },
+    {
+      "speaker": "Felix Wagner",
+      "start_sec": 1883.2,
+      "text": "I track each deal by the next step, the buyer's role and a date. I only count a deal when the buyer has agreed to a next meeting."
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+ "7610b624b69770455b151a9299fd20e43a506db9": {
+  "data": {
+   "kind": "customer",
+   "account_id": "acme",
+   "requisition_id": "",
+   "person_guess": "Lena, Acme procurement",
+   "confidence": "high",
+   "line_id": "m14.2",
+   "quote": "this is Lena from Acme procurement. I'm calling about the three-year contract.",
+   "reason": "Caller identifies as Acme procurement discussing a contract with Quillfield."
+  },
+  "ms": 2074,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "0cae31c4c12c9c826417be016909457d7a848e88": {
+  "data": {
+   "kind": "interview",
+   "account_id": "",
+   "requisition_id": "R-102",
+   "person_guess": "Felix Wagner, candidate for Account Executive DACH",
+   "confidence": "high",
+   "line_id": "m29.1",
+   "quote": "Thanks for applying for the Account Executive role for DACH.",
+   "reason": "Tom interviews an applicant for open R-102 role; candidate Felix Wagner introduces himself."
+  },
+  "ms": 2230,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "c94680e1ca85eca8907531f2d9bcb1d2ec952c3d": {
+  "data": {
+   "summary": "The 2024 kickoff set a goal to double customers with over 200 seats. New-customer list prices rise 8% from March, existing customers keep current pricing until renewal. Questions go to the general channel."
+  },
+  "ms": 1805,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "74a89bfd21814924c47bd3f4fc304d9f63b9aac9": {
+  "data": {
+   "summary": "Acme and Quillfield kicked off a Hamburg route-planning pilot: 2,000 euros monthly for three months, up to forty users. Quillfield will prepare a volume offer for about 300 seats before the pilot review."
+  },
+  "ms": 1827,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "0c47bff7ae9b0936cb693e6717904e3ebe556b71": {
+  "data": {
+   "summary": "Kestrel Bank's security review covered SSO, audit logs and data storage. Quillfield confirmed SAML/OIDC, 12-month logs and Frankfurt hosting. Kestrel needs a UK data region before proceeding; Quillfield will follow up."
+  },
+  "ms": 1843,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "b3425a368bb90e6e516bd56ffaf533b629bca0b5": {
+  "data": {
+   "summary": "Acme and Quillfield held a discovery call on route planning for about 300 dispatchers. Acme raised price concerns and IT needs, so Quillfield will send its security pack today and aim to start a paid pilot in May."
+  },
+  "ms": 1872,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "c7e1eb5c8ed4a0888e8d47764de2c1c2f2c57c6c": {
+  "data": {
+   "summary": "The product sync reviewed customer requests for analytics; Acme wants daily delay reports by region and driver. The team agreed to start with a region-level prototype, due in four weeks, to test whether it sells."
+  },
+  "ms": 1945,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "b57a6f9bcbc4dd9630549530d7c55ad9a45087b7": {
+  "data": {
+   "summary": "Oliver and Leo reviewed DACH deals, focusing on Acme's September pilot review. Leo must not promise discounts without Oliver, and bring back numbers. Next year's targets will be discussed next week."
+  },
+  "ms": 1275,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "e5962b613db3a4e41e6aee8b192484f792df6c8e": {
+  "data": {
+   "summary": "The 2025 kickoff covered last year's 40% revenue growth and 11 new enterprise customers, plus the Acme deal. Discounts above 15% need finance approval, UK region launches Q2, analytics beta in summer."
+  },
+  "ms": 1218,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "4de398bdbc077a18c86042be75cfe23d24117cce": {
+  "data": {
+   "summary": "Kestrel Bank reviewed Quillfield's proposal for 120 seats with SSO and audit logs. Kestrel cannot sign until data residency in the UK is available, so both sides agreed to pause until Quillfield's UK region goes live, expected Q2 2025."
+  },
+  "ms": 1311,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "cfc39446583b908caa08622bd932a2c9cf8c383f": {
+  "data": {
+   "summary": "Acme and Quillfield reviewed the pilot, which shows 82% daily use and 14% less planning time. Acme needs about 20% off for 300 seats on a multi-year term to fit the 2025 budget, and wants a January rollout. Quillfield will bring back a 300-seat offer with a multi-year option by end of October."
+  },
+  "ms": 1488,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "46364bc50a4e2c242de203cd48bb569c4ea40bcb": {
+  "data": {
+   "summary": "A role-play practicing a pricing complaint: a customer says they pay for 30 seats but only ten people use them. The speaker agreed to review seat usage and offer fewer seats or another plan, not a lower price. Feedback: listen first, apologize without being defensive, request usage numbers earlier, and agree on a clear next step."
+  },
+  "ms": 1497,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "9a72896a184ee15285163d138b1ed9086ecf45b9": {
+  "data": {
+   "summary": "Acme and Quillfield discussed renewal and rollout pricing. Quillfield offered 15% off for two years; Acme wants a flat-price three-year term and 300 seats. Quillfield will send a proposal within two weeks."
+  },
+  "ms": 1206,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "0ad9d57d430775a5a3898b20ab2cd8e49bc2c89d": {
+  "data": {
+   "summary": "Weekly sales check-in. Acme's CFO pushed back on a fifteen percent discount and mentioned Cargolytics at twenty-five. Oliver said not to go below fifteen without him and asked Maria to keep him updated on Acme."
+  },
+  "ms": 1215,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "a39eecae8e50082bd017c8ac23d05d06020a4547": {
+  "data": {
+   "summary": "Helen and Oliver discussed the Acme deal, where the client wants a three-year flat price. Helen approved up to 25% off if they sign for three years, starting at 15% and looping in Rachel for anything above 18%. Leo is moving to the Nordics team, and Maria takes over Acme with handover notes done."
+  },
+  "ms": 1319,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "d6ab4161d7c6328058e2afe6bddd0a6b32035a68": {
+  "data": {
+   "summary": "Oliver asked about Acme's request for a flat three-year price and 20% off for 300 seats. Rachel approved up to 18% on a three-year flat term, with 20% only if Acme also buys analytics, and net-60 terms."
+  },
+  "ms": 1163,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "56cea643b7bd07aae3b2f0e8b5c43d061e4d01c8": {
+  "data": {
+   "summary": "Lena from Acme procurement called about the three-year contract, requesting flat per-seat pricing and net-60 terms. Maria agreed to return with an answer by Friday, conditional on volume."
+  },
+  "ms": 1215,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "bff41842291553c61b904d9cf69b6b1e0876823c": {
+  "data": {
+   "summary": "Sales pipeline review on big deals. Acme should close this month at 18% off with a flat three-year price; a 20% discount is allowed only if analytics is in the same contract. Kestrel Bank awaits the UK region. Two new Nordic logistics leads will be reviewed next week."
+  },
+  "ms": 1252,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "6e420406918e8b76e5cc0449cf28ce4aeb2fd191": {
+  "data": {
+   "summary": "Recruiter screen for a Senior Backend Engineer role. The candidate, a former Acme backend engineer, wants a smaller company and quoted about 95k euros, which the recruiter said is within range. Next step is a technical interview."
+  },
+  "ms": 1243,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "79482ef88c805854b4f6a6242591627b7b5cddbd": {
+  "data": {
+   "summary": "The team debriefed on Chris Doyle for the backend role. Interviewers unanimously agreed to hire him, citing strong system design and noting weaker testing skills. Priyanka approved the hire, and Tom will send an offer around 95k euros tomorrow."
+  },
+  "ms": 1326,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "80d1a87df0dc22388a5540af88c9b42d65b76fba": {
+  "data": {
+   "summary": "Technical interview of Nadia Haddad covering data pipelines and debugging a slow query, where she proposed checking the query plan for a missing date index. Interviewers explained on-call rotates weekly with two people and no night paging for small issues."
+  },
+  "ms": 1300,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "fa07549dae1c5e6ac10b04d237e804a011640a02": {
+  "data": {
+   "summary": "Backend technical interview with candidate Chris Doyle on designing a delivery-to-driver assignment service for about 50,000 deliveries per hour and 5,000 drivers. He proposed Postgres, a queue, row locking, and idempotent assignment. Next steps will follow."
+  },
+  "ms": 1434,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "4c8357aefa70a1a8d4bfdd2cd73cbbb365857a76": {
+  "data": {
+   "summary": "Nadia Haddad's final interview for a Quillfield engineering role covered team structure, decision-making, values, and growth plans. She would own the analytics module data pipeline, targeting a September beta. Quillfield will decide by end of week."
+  },
+  "ms": 1105,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "0d3f81389dd53a5cd8c27430fb79852ec5463379": {
+  "data": {
+   "summary": "Quillfield demoed store delivery route planning to Novatek Retail. Novatek has budget for fifty seats in Q3, and a two-region pilot was proposed. Sam will send the recording and setup guide."
+  },
+  "ms": 1244,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "4cc4e0aae31b49453ca6aa64970a9f0fa5681ef3": {
+  "data": {
+   "summary": "Q3 engineering planning: UK region launched in June and Kestrel Bank can now move, with load monitored. SSO group mapping and error page improvements take three weeks; analytics beta by September. Summer on-call uses weekly shifts, and Priyanka will write the schedule."
+  },
+  "ms": 1207,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "38028427436f304250df7d8e2df1e619c9326516": {
+  "data": {
+   "summary": "Harbor & Pine asked about switching from monthly to annual billing, which gives two months free with one yearly invoice. They agreed to switch, Grace will add a PO number field as admin, and Quillfield will send the new invoice this week."
+  },
+  "ms": 1157,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "c0613aafe672158acdbef49f5d8e9b99ff8f194f": {
+  "data": {
+   "summary": "Helen and Rachel reviewed cash runway (19 months, better than plan) and Q3 costs, driven by cloud costs and two September events. Helen cut one event and proposed a September hiring freeze for non-revenue roles, keeping open sales and engineering roles; it stays confidential until the board meeting, and Rachel will prepare the board deck numbers."
+  },
+  "ms": 1384,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "fa4b0e52919686c33fdcf00f4b93c1fbe46f9bc2": {
+  "data": {
+   "summary": "Quillfield's Ana Kowalska onboarded Grace Liu of Harbor & Pine: admin account created, Grace to import eleven depots from a template this week, two recorded one-hour training sessions for 25 planners, and a weekly check-in; Ana will send invites today."
+  },
+  "ms": 1165,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "09cbe2eb3ea358af0b215382378af2d186f62c92": {
+  "data": {
+   "summary": "Helen and Martin discussed a possible five-year partnership tied to Quillfield's analytics roadmap, with Acme wanting regional delay reports before summer. Helen will share the roadmap and pricing; Martin will arrange next steps."
+  },
+  "ms": 1331,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "9069adee6c26e9d84e96279ad5395339d9361e32": {
+  "data": {
+   "summary": "Acme's Q4 2025 review covered 300 active seats at 78% daily use and a three-year price lock. Acme asked for route analytics bundled into the current price; Quillfield offered a discount for the add-on and will send a number before January, plus a demo for regional managers."
+  },
+  "ms": 1164,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "faf87f4eedbfc072e0a0bdf118f9105891b325fb": {
+  "data": {
+   "summary": "Felix Wagner ran a mock sales pitch to a Brightway Freight COO, covering manual route planning, sixty weekly hours, and price concerns. He proposed a one-depot pilot and a smaller starting option."
+  },
+  "ms": 1257,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "fad30673f726974d531b3f698565ba1ad5432988": {
+  "data": {
+   "summary": "Intro call with candidate Felix Wagner for the DACH Account Executive role. He has six years of German SaaS sales, a three-month notice period, and uses German and English daily. Next step: a 45-minute sales pitch exercise, with details to be emailed today."
+  },
+  "ms": 1456,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "703464462461a7bc33ed9d8b6ef0bad6b1731405": {
+  "data": {
+   "summary": "Debrief on Felix Wagner for the Account Executive role. The team agreed to make him an offer, with strong discovery and objection handling noted. Tom will prepare the offer for Oliver's review, including a start date tied to his notice period."
+  },
+  "ms": 1142,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "d07472fa50839375005e431f8ed3835d0864438d": {
+  "data": {
+   "summary": "Kestrel Bank's renewal call: service has been good since the UK region move. Kestrel asked to keep the current price, and Quillfield offered a flat price for a two-year term. Sarah will take it to her board in about three weeks."
+  },
+  "ms": 1154,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "88120f8a46248ef23237a15e0e80438d4b028aea": {
+  "data": {
+   "summary": "Helen and Oliver agreed on a 30 percent 2026 sales growth target and to hire one Nordics salesperson now, adding a second after Q1. Oliver will send Helen a 90-day improvement plan for Leo by end of next week, before he talks to him."
+  },
+  "ms": 1315,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "3ad8ecd496070209f5b37d9d50657fbe0d39c2b5": {
+  "data": {
+   "summary": "Pricing committee on the 2026 price list. A five percent list price rise from July was proposed, with existing three-year contracts keeping locked prices. Analytics pricing was set at twelve percent of the license, dropping to ten only for deals above 400 seats. Julia will update the price list and order forms."
+  },
+  "ms": 1243,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "9d3b333b0ad92700e9f16a55d75852742085d440": {
+  "data": {
+   "summary": "Acme expansion call: Acme will add 150 Hamburg seats if the 2025 per-seat price holds, and agreed to a 12% analytics fee. Quillfield will send the order form today, and dashboards are ready for summer if Acme supplies delivery data by May."
+  },
+  "ms": 1489,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "f524f328671804282a847c00413b63fa4da43f2b": {
+  "data": {
+   "summary": "Quillfield and Novatek discussed renewal after a 12% price rise; Quillfield offered 8% loyalty discount for two years. Piotr will decide by end of May, and Quillfield will send the written offer today."
+  },
+  "ms": 1235,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "a2829b8f0c7f60c304f21a7afb65ee16d102cd26": {
+  "data": {
+   "summary": "Mid-year all-hands on 2026-06-02 covered progress: Acme added 150 seats in April, list prices rise 5% from July for new contracts, Analytics became generally available with twelve customers, and planner page loads were halved."
+  },
+  "ms": 1236,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "071361ff2cc946a2c27bc1e61e5573d9bec11c59": {
+  "data": {
+   "summary": "Kestrel Bank's QBR reviewed strong usage and low support tickets. Kestrel will add two departments (about 60 seats) at the current per-seat price, starting next month. Quillfield will send the order form and updated sub-processor list."
+  },
+  "ms": 1166,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "9bbd213a3baa5377c7be3a58374a9ce290e51148": {
+  "data": {
+   "summary": "Ana and Jonas checked on the Acme analytics rollout. Hamburg managers use the dashboard daily, but two regions still distrust it. Ana will book two October training sessions and invite the new team leads."
+  },
+  "ms": 1089,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "5dc1af464874bca68bf431a795a4c9a644024d9d": {
+  "data": {
+   "summary": "Tom screened Mia Sorensen for the Account Executive DACH role. She has five years of B2B sales, speaks German and Danish, and expects about 70k euros base plus commission. Next step is a call with VP Sales Oliver."
+  },
+  "ms": 1329,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ },
+ "48f5e7a8d2cb94d8ed6e1d2d16dc5d8d1d5cd9cf": {
+  "data": {
+   "summary": "Pricing committee discussed a five percent list price increase from July, applying only to new customers, with existing contracts keeping locked prices. For analytics, the rule is twelve percent of license, dropping to ten only for deals above four hundred seats; Julia will update the price list and order forms."
+  },
+  "ms": 1569,
+  "model": "claude-haiku-5-5",
+  "label": "Haiku 5.5",
+  "effort": "low"
+ }
+}

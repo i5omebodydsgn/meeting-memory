@@ -1,0 +1,83 @@
+{
+  "id": "no_1053d380",
+  "meeting_title": "Technical interview — backend",
+  "start_local": "2025-05-13 14:01",
+  "tz_offset": "+02:00",
+  "length_min": 59,
+  "host_email": "erik.lund@quillfield.io",
+  "attendees": [
+    {
+      "name": "Erik Lund",
+      "email": "erik.lund@quillfield.io"
+    },
+    {
+      "name": "Ben Carter",
+      "email": "ben.carter@quillfield.io"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 2": "Erik Lund"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:02:49",
+      "text": "Happy to. Please tell me the problem."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:05:32",
+      "text": "Design a service that assigns deliveries to drivers. It needs to handle peak load in the morning."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:10:31",
+      "text": "I would first ask about scale. How many deliveries and drivers at peak?"
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:14:32",
+      "text": "About 50 thousand deliveries in one hour, and five thousand drivers"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:18:03",
+      "text": "Then I [inaudible] use Postgres for the main data and a queue for assignment requests."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:22:33",
+      "text": "Why [inaudible] queue and not direct calls?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:25:15",
+      "text": "A queue smooths the peaks, and we can retry failed jobs without losing orders"
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:29:31",
+      "text": "How would you avoid giving one delivery to two drivers?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:32:45",
+      "text": "I would lock the delivery row [inaudible] the database and make the assignment step idempotent."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:37:15",
+      "text": "Nice. How would you test this service?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:39:59",
+      "text": "Mostly unit tests on the assignment rules and I would add load tests later."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:44:14",
+      "text": "Thanks, Chris. We will be in touch about next steps."
+    }
+  ]
+}

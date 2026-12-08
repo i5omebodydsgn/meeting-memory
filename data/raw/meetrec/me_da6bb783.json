@@ -1,0 +1,78 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_da6bb783",
+  "calendar_event_id": "evt-6J1V80",
+  "title": "Acme analytics rollout check-in",
+  "started_at": "2026-09-22T15:00:00+02:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Ana Kowalska",
+    "email": "ana.kowalska@quillfield.io"
+  },
+  "invitees": [
+    "ana.kowalska@quillfield.io",
+    "jonas.weber@acme.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "display_name": "Jonas Weber",
+      "email": "jonas.weber@acme.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 4,
+      "text": "Hi Jonas, thanks for the time. How is the analytics rollout going?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 152.3,
+      "text": "The managers in Hamburg use the delay dashboard every morning now."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 290.8,
+      "text": "That's great. Any issues in the other regions?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 399.8,
+      "text": "Two regions still export data to spreadsheets. They don't trust the numbers yet."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 557.9,
+      "text": "Let's run a short session where we compare the dashboard with their spreadsheets."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 716,
+      "text": "Good idea. No pricing questions from our side this time. The price is fine now; we just need more training."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 942.8,
+      "text": "I'll book two training sessions in October."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1049.9,
+      "text": "Please include the new team leads from the hundred and fifty seats we added."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1217.8,
+      "text": "Will do. I'll send the invites tomorrow."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1324.9,
+      "text": "Thanks, Ana."
+    }
+  ]
+}

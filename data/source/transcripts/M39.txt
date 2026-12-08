@@ -1,0 +1,10 @@
+Ana Kowalska: Hi Jonas, thanks for the time. How is the analytics rollout going?
+Jonas Weber: The managers in Hamburg use the delay dashboard every morning now.
+Ana Kowalska: That's great. Any issues in the other regions?
+Jonas Weber: Two regions still export data to spreadsheets. They don't trust the numbers yet.
+Ana Kowalska: Let's run a short session where we compare the dashboard with their spreadsheets.
+Jonas Weber: Good idea. No pricing questions from our side this time. The price is fine now; we just need more training.
+Ana Kowalska: I'll book two training sessions in October.
+Jonas Weber: Please include the new team leads from the hundred and fifty seats we added.
+Ana Kowalska: Will do. I'll send the invites tomorrow.
+Jonas Weber: Thanks, Ana.

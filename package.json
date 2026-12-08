@@ -1,0 +1,17 @@
+{
+  "name": "meeting-memory-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Meeting memory: a working slice for Quillfield (hypothetical company)",
+  "scripts": {
+    "raw": "node scripts/make-raw.mjs",
+    "ingest": "node scripts/ingest.mjs",
+    "check": "node scripts/check.mjs",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "zod": "^4.6.7"
+  }
+}

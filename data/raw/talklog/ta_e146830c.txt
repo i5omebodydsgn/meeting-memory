@@ -1,0 +1,19 @@
+TALKLOG EXPORT
+TITLE: Novatek Retail — product demo
+DATE: 2025-06-17 10:01 CEST
+DURATION: 39 min
+RECORDED BY: Maria Santos
+ATTENDEES: Maria Santos, Sam Okafor, Piotr Zielinski, +48 600 123 456
+
+[00:01:34] Sam Okafor: Thanks, Maria. I will start with a normal day. You load the store orders and the vans.
+[00:04:55] Piotr Zielinski: How many stops can it plan at once?
+[00:06:46] Sam Okafor: A few thousand. It balances the load and respects delivery windows for each store.
+[00:09:35] Piotr Zielinski: What if a store closes early on one day?
+[00:11:37] Sam Okafor: You change the window, and the plan updates in seconds.
+[00:13:47] +48 600 123 456: Sorry, I'm on my phone and I joined late. Please carry on
+[00:16:17] Piotr Zielinski: We have budget [inaudible] fifty seats in Q3.
+[00:18:08] Maria Santos: That is good to hear. We can start with a pilot in two regions.
+[00:20:59] +48 600 123 456: This is Kasia from Novatek finance — what's the price for fifty seats?
+[00:23:38] Maria Santos: For fifty seats it's 44 euros per seat per month on an annual plan.
+[00:26:29] +48 600 123 456: Thank [inaudible] I will check that against our budget.
+[00:28:31] Sam Okafor: I will send the [inaudible] recording and a short setup guide after the call.

@@ -1,0 +1,70 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_10380e11",
+  "calendar_event_id": "evt-0A1H16",
+  "title": "All-hands — 2025 kickoff",
+  "started_at": "2025-01-13T10:00:00+01:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "Helen Ward",
+    "email": "helen.ward@quillfield.io"
+  },
+  "invitees": [
+    "all@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Helen Ward",
+      "email": "helen.ward@quillfield.io"
+    },
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Rachel Kim",
+      "email": "rachel.kim@quillfield.io"
+    },
+    {
+      "display_name": "David Chen",
+      "email": "david.chen@quillfield.io"
+    },
+    {
+      "display_name": "Julia Novak",
+      "email": "julia.novak@quillfield.io"
+    }
+  ],
+  "participant_count": 56,
+  "transcript": [
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 4,
+      "text": "Welcome to 2025. Last year we grew revenue by forty percent."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 337.7,
+      "text": "We closed eleven new enterprise customers. The biggest open deal is Acme, with three hundred seats."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 789.5,
+      "text": "We stay disciplined on discounts. Anything above fifteen percent needs finance approval."
+    },
+    {
+      "speaker": "David Chen",
+      "start_sec": 1146.8,
+      "text": "The UK region is coming in Q2. That unblocks deals in banking."
+    },
+    {
+      "speaker": "Julia Novak",
+      "start_sec": 1504.1,
+      "text": "The analytics module goes into beta in the summer."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1790.5,
+      "text": "Thanks, all. Let's make it a good year."
+    }
+  ]
+}

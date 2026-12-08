@@ -1,0 +1,73 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_68ad9d59",
+  "calendar_event_id": "evt-4L8Z20",
+  "title": "Helen / Oliver 1:1",
+  "started_at": "2025-03-10T17:00:00+01:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Helen Ward",
+    "email": "helen.ward@quillfield.io"
+  },
+  "invitees": [
+    "helen.ward@quillfield.io",
+    "oliver.grant@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Helen Ward",
+      "email": "helen.ward@quillfield.io"
+    },
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 4,
+      "text": "Let's start with the pipeline. Where are we on Acme?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 147.9,
+      "text": "They want three years and a flat price, and they keep quoting Cargolytics at twenty-five percent off."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 368.6,
+      "text": "On Acme — I'm fine going to twenty-five percent if they sign for three years."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 567.4,
+      "text": "But don't tell the team the floor. Start at fifteen."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 711.3,
+      "text": "Understood. Rachel will want to approve anything above eighteen."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 844.2,
+      "text": "That's fine, loop her in. Next topic: Leo."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 966.2,
+      "text": "Leo asked to move to the Nordics team. Maria is taking over Acme fully."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1154,
+      "text": "Good. Make sure the handover notes are complete."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1276,
+      "text": "Already done. Maria has been on the account since January."
+    }
+  ]
+}

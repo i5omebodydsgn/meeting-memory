@@ -1,0 +1,6 @@
+.vercel
+.env*
+node_modules
+.DS_Store
+data/state.json
+data/usage.jsonl

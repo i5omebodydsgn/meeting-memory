@@ -1,0 +1,17 @@
+# Upload only what the hosted demo runs on: the handler, lib/, public/, package files, and the imported meetings.
+.env*
+.DS_Store
+*.log
+node_modules
+README.md
+CONTRACT.md
+archive
+scripts
+tests
+data/raw
+data/source
+data/state.json
+data/usage.jsonl
+data/ai-cache.json
+data/organizer-answers.json
+data/import-report.md

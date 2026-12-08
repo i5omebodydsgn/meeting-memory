@@ -1,0 +1,96 @@
+{
+  "id": "no_d02ec50f",
+  "meeting_title": "Harbor & Pine — billing question",
+  "start_local": "2025-09-09 11:00",
+  "tz_offset": "+02:00",
+  "length_min": 20,
+  "host_email": "ana.kowalska@quillfield.io",
+  "attendees": [
+    {
+      "name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "name": "Grace Liu",
+      "email": "grace@harborandpine.com"
+    },
+    {
+      "name": "Guest",
+      "email": null
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Ana Kowalska"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Thanks for joining, everyone. Grace and Tim have a question about billing."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:01:21",
+      "text": "Yes. We pay monthly today, and Tim thinks annual billing may be easier for us."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:02:54",
+      "text": "Hi, I'm Tim from accounts. I handle the invoices."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:03:56",
+      "text": "Hi, Tim. Happy to explain how annual billing works."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:04:58",
+      "text": "If you switch to annual billing, you get two months free."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:06:10",
+      "text": "That is helpful. Is it one invoice per year?"
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:07:12",
+      "text": "Yes, one invoice at the start of the year."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:08:14",
+      "text": "Can we add our PO number on the invoice? Our system rejects invoices without one."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:09:46",
+      "text": "Yes, there is a field in the billing settings. Grace, you can add it as admin."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:11:24",
+      "text": "I will do that after the call."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:12:20",
+      "text": "Please send me the new invoice before the payment date so I can check it."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:13:53",
+      "text": "I will prepare it this week and send it to you and Grace."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:15:15",
+      "text": "Great. Let's switch to annual billing then."
+    }
+  ]
+}

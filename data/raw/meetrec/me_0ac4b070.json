@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_0ac4b070",
+  "calendar_event_id": "evt-7A3F13",
+  "title": "Technical interview — backend",
+  "started_at": "2025-05-13T14:00:00+02:00",
+  "duration_sec": 3600,
+  "owner": {
+    "name": "Ben Carter",
+    "email": "ben.carter@quillfield.io"
+  },
+  "invitees": [
+    "ben.carter@quillfield.io",
+    "erik.lund@quillfield.io",
+    "chris.doyle.dev@gmail.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Ben Carter",
+      "email": "ben.carter@quillfield.io"
+    },
+    {
+      "display_name": "Erik Lund",
+      "email": "erik.lund@quillfield.io"
+    },
+    {
+      "display_name": "Chris Doyle",
+      "email": "chris.doyle.dev@gmail.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Ben Carter",
+      "start_sec": 4,
+      "text": "Thanks for joining, Chris. Today we will do a system design exercise."
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 229.3,
+      "text": "Happy to. Please tell me the problem."
+    },
+    {
+      "speaker": "Erik Lund",
+      "start_sec": 392,
+      "text": "Design a service that assigns deliveries to drivers. It needs to handle peak load in the morning."
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 691.8,
+      "text": "I would first ask about scale. How many deliveries and drivers at peak?"
+    },
+    {
+      "speaker": "Ben Carter",
+      "start_sec": 932,
+      "text": "About 50 thousand deliveries in one hour, and five thousand drivers."
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 1142.4,
+      "text": "Then I would use Postgres for the main data and a queue for assignment requests."
+    },
+    {
+      "speaker": "Erik Lund",
+      "start_sec": 1412.4,
+      "text": "Why a queue and not direct calls?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 1575.1,
+      "text": "A queue smooths the peaks, and we can retry failed jobs without losing orders."
+    },
+    {
+      "speaker": "Ben Carter",
+      "start_sec": 1830.2,
+      "text": "How would you avoid giving one delivery to two drivers?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 2025.7,
+      "text": "I would lock the delivery row in the database and make the assignment step idempotent."
+    },
+    {
+      "speaker": "Erik Lund",
+      "start_sec": 2295.7,
+      "text": "Nice. How would you test this service?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 2458.4,
+      "text": "Mostly unit tests on the assignment rules, and I would add load tests later."
+    },
+    {
+      "speaker": "Ben Carter",
+      "start_sec": 2713.5,
+      "text": "Thanks, Chris. We will be in touch about next steps."
+    }
+  ]
+}

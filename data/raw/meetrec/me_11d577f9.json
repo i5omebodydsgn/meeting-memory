@@ -1,0 +1,93 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_11d577f9",
+  "calendar_event_id": "evt-4L8Z21",
+  "title": "Helen / Oliver 1:1",
+  "started_at": "2026-01-14T17:00:00+01:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Helen Ward",
+    "email": "helen.ward@quillfield.io"
+  },
+  "invitees": [
+    "helen.ward@quillfield.io",
+    "oliver.grant@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Helen Ward",
+      "email": "helen.ward@quillfield.io"
+    },
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 4,
+      "text": "Thanks for joining, Oliver. Let's talk about the 2026 sales targets."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 113.6,
+      "text": "I think a 30 percent growth target is realistic, with most of it from existing customers."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 261.9,
+      "text": "I agree. What about the Nordics team?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 346.7,
+      "text": "I would like to hire two people there. Demand is strong, and the first deals look good."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 502.8,
+      "text": "Let's start with one and add a second after the first quarter."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 620.2,
+      "text": "That works for me."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 704.9,
+      "text": "Maria had a strong year, I think."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 789.6,
+      "text": "She did. She closed her renewals early and brought in two new logos."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 914.7,
+      "text": "Great."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 999.5,
+      "text": "Leo missed his number two quarters in a row; let's put a plan in place."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1140.1,
+      "text": "Agreed. I will write a 90-day plan with clear weekly goals."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1249.7,
+      "text": "Please share it with me before you talk to him."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1351.5,
+      "text": "I will send it by the end of next week."
+    }
+  ]
+}

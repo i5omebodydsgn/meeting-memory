@@ -1,0 +1,13 @@
+Ana Kowalska: Thanks for joining, everyone. Grace and Tim have a question about billing.
+Grace Liu: Yes. We pay monthly today, and Tim thinks annual billing may be easier for us.
+Tim Brooks: Hi, I'm Tim from accounts. I handle the invoices.
+Maria Santos: Hi, Tim. Happy to explain how annual billing works.
+Maria Santos: If you switch to annual billing, you get two months free.
+Tim Brooks: That is helpful. Is it one invoice per year?
+Maria Santos: Yes, one invoice at the start of the year.
+Tim Brooks: Can we add our PO number on the invoice? Our system rejects invoices without one.
+Ana Kowalska: Yes, there is a field in the billing settings. Grace, you can add it as admin.
+Grace Liu: I will do that after the call.
+Tim Brooks: Please send me the new invoice before the payment date so I can check it.
+Maria Santos: I will prepare it this week and send it to you and Grace.
+Grace Liu: Great. Let's switch to annual billing then.

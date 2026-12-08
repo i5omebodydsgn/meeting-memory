@@ -1,0 +1,19 @@
+TALKLOG EXPORT
+TITLE: Kestrel Bank — proposal walkthrough
+DATE: 2024-11-06 11:00 CET
+DURATION: 30 min
+RECORDED BY: Maria Santos
+ATTENDEES: Maria Santos, Oliver Grant, Sarah Lin
+
+[00:00:04] Maria Santos: Thanks for making time, Sarah. Today I want to walk you through the proposal.
+[00:02:25] Sarah Lin: Great. Please start with the scope.
+[00:03:55] Maria Santos: It covers about 120 seats for the digital team. That includes SSO and audit logs.
+[00:06:25] Sarah Lin: The feature list looks right for us.
+[00:07:55] Maria Santos: We also include onboarding for your planners in the first month.
+[00:09:51] Sarah Lin: Your price is fine. The blocker is that our data has to stay in the UK.
+[00:12:29] Oliver Grant: We're opening a UK region in Q2 2025.
+[00:14:01] Sarah Lin: That is helpful to know. We can't sign before it is live.
+[00:16:06] Maria Santos: Then let's pause the proposal and revisit once the UK region is live.
+[00:18:19] Sarah Lin: Agreed. Please send me a note when you have a firm date.
+[00:20:23] Oliver Grant: We will. Thank you for being open with us, Sarah.
+[00:22:12] Maria Santos: I will keep the proposal ready so we can restart quickly.

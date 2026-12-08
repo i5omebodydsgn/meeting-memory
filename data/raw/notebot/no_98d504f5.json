@@ -1,0 +1,74 @@
+{
+  "id": "no_98d504f5",
+  "meeting_title": "Recording",
+  "start_local": "2024-10-15 16:00",
+  "tz_offset": "+02:00",
+  "length_min": 20,
+  "host_email": "ana.kowalska@quillfield.io",
+  "attendees": null,
+  "speaker_map": {
+    "Speaker 1": "Ana Kowalska"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Let's start. I'm Bluefin Logistics, and I'm not happy. Your price is too high for what we use."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:01:45",
+      "text": "Thanks for telling me. I want to understand. Which part feels too expensive?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:03:02",
+      "text": "We have 30 seats, but only ten people log in. We are paying for people who don't use it."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:47",
+      "text": "That makes sense. Let me check how the seats are used, and then we can find a better fit."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:06:33",
+      "text": "You can't just change the price, can you?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:07:26",
+      "text": "I can't promise a lower price, but I can look at fewer seats or a different plan."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:09:02",
+      "text": "Fewer seats would be a start. But why did nobody tell us earlier?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:10:19",
+      "text": "You are right, and I'm sorry. We should have reached out sooner."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:11:31",
+      "text": "Okay, that is better. Let's stop the role-play here."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:12:29",
+      "text": "Thanks, Ana. How did I do?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:13:21",
+      "text": "Good. You listened first and you said sorry without being defensive."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:14:29",
+      "text": "Next time, ask for the usage numbers earlier and agree on one clear next step before the call ends."
+    }
+  ]
+}

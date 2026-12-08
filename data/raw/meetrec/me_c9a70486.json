@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_c9a70486",
+  "calendar_event_id": "evt-7Q2K19",
+  "title": "Acme <> Quillfield — discovery call",
+  "started_at": "2024-02-13T10:00:00+01:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Leo Brandt",
+    "email": "leo.brandt@quillfield.io"
+  },
+  "invitees": [
+    "leo.brandt@quillfield.io",
+    "sam.okafor@quillfield.io",
+    "jonas.weber@acme.com",
+    "mark.obrien@acme.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Leo Brandt",
+      "email": "leo.brandt@quillfield.io"
+    },
+    {
+      "display_name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    },
+    {
+      "display_name": "Jonas Weber",
+      "email": "jonas.weber@acme.com"
+    },
+    {
+      "display_name": "Mark O'Brien",
+      "email": "mark.obrien@acme.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 4,
+      "text": "Thanks for joining, Jonas and Mark. I'm Leo, I look after new customers in DACH, and Sam is our sales engineer."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 156.6,
+      "text": "Thanks, Leo. Quick context: we plan routes for about three hundred dispatchers, mostly in spreadsheets today."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 277.6,
+      "text": "That's a common starting point. Most teams replace two or three tools in the first year."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 398.5,
+      "text": "The product looks strong in the demo you sent. Honestly, the per-seat price is the problem. Cargolytics charges us about thirty percent less per seat."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 576.4,
+      "text": "Understood. Our list price for 2024 is 42 euros per seat per month, and it includes the planning module."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 716.4,
+      "text": "Cargolytics sells planning as an add-on, so the gap is smaller than it looks. But my CFO will compare the headline number."
+    },
+    {
+      "speaker": "Mark O'Brien",
+      "start_sec": 875.3,
+      "text": "Before we talk price, IT needs SSO and an EU data center."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 970.9,
+      "text": "We support SSO with Okta and Azure AD, and customer data for the EU is hosted in Frankfurt."
+    },
+    {
+      "speaker": "Mark O'Brien",
+      "start_sec": 1104.6,
+      "text": "Good. Then I need your security pack for our review."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 1187.6,
+      "text": "I'll send it today. Would a paid pilot help you build the case internally?"
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1295.9,
+      "text": "Yes. A pilot in one region would make the price discussion easier."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 1391.5,
+      "text": "Great. Let's aim to start the pilot in May."
+    }
+  ]
+}

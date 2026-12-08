@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_30253506",
+  "calendar_event_id": "evt-5H2N88",
+  "title": "Acme expansion 2026",
+  "started_at": "2026-04-15T10:00:00+02:00",
+  "duration_sec": 2400,
+  "owner": {
+    "name": "Maria Santos",
+    "email": "maria.santos@quillfield.io"
+  },
+  "invitees": [
+    "maria.santos@quillfield.io",
+    "sam.okafor@quillfield.io",
+    "priya.nair@acme.com",
+    "jonas.weber@acme.com",
+    "dan.kowal.consulting@gmail.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    },
+    {
+      "display_name": "Priya Nair",
+      "email": "priya.nair@acme.com"
+    },
+    {
+      "display_name": "Jonas Weber",
+      "email": "jonas.weber@acme.com"
+    },
+    {
+      "display_name": "Dan Kowal",
+      "email": "dan.kowal.consulting@gmail.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 4,
+      "text": "Thanks, everyone. Dan, welcome. You're helping Acme with the vendor review, right?"
+    },
+    {
+      "speaker": "Dan Kowal",
+      "start_sec": 183,
+      "text": "Yes, I'm an outside consultant for Priya's team."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 314.6,
+      "text": "We want to add a hundred and fifty seats in the Hamburg region."
+    },
+    {
+      "speaker": "Priya Nair",
+      "start_sec": 505.5,
+      "text": "We will add them if the per-seat price stays at the 2025 level."
+    },
+    {
+      "speaker": "Dan Kowal",
+      "start_sec": 696.3,
+      "text": "And the analytics module should cost no more than ten percent of the license."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 899,
+      "text": "Same per-seat price for the new seats works for us. For analytics I can offer twelve percent."
+    },
+    {
+      "speaker": "Priya Nair",
+      "start_sec": 1137.2,
+      "text": "Twelve is acceptable. Send the paperwork."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 1266.5,
+      "text": "For the new seats we'll reuse the SSO setup, so onboarding takes about a week."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1481,
+      "text": "Can the analytics dashboards be ready for the summer peak?"
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 1636.3,
+      "text": "Yes, if we get last year's delivery data by May."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1791.6,
+      "text": "I'll send the order form today."
+    }
+  ]
+}

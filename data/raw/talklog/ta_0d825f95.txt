@@ -1,0 +1,14 @@
+TALKLOG EXPORT
+TITLE: All hands 2024 kickoff
+DATE: 2024-01-15 10:00 CET
+DURATION: 45 min
+RECORDED BY: Julia Novak
+ATTENDEES: Helen Ward, Oliver Grant, David Chen, Julia Novak and 43 others
+
+[00:00:03] Helen Ward: Good morning, everyone, and welcome to 2024. Thank you for a strong year.
+[00:04:54] Helen Ward: Our goal this year is simple: double the number of customers with more than two hundred seats.
+[00:10:57] Oliver Grant: One [inaudible] update: list price goes up eight percent for new customers from March.
+[00:16:07] Oliver Grant: Existing customers keep their current price until renewal.
+[00:19:26] David Chen: On product: SSO on every plan, and our EU data center in Frankfurt is now live.
+[00:25:11] Julia Novak: And we start discovery on an analytics module. Several customers are asking for it.
+[00:30:21] Helen Ward: Any questions, post them in the general [inaudible] and we'll answer this week

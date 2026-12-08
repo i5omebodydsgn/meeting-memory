@@ -1,0 +1,68 @@
+{
+  "id": "no_6ede28d2",
+  "meeting_title": "Call",
+  "start_local": "2025-03-11 16:30",
+  "tz_offset": "+01:00",
+  "length_min": 20,
+  "host_email": "maria.santos@quillfield.io",
+  "attendees": [
+    {
+      "name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "name": "Guest",
+      "email": null
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Maria Santos"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Hello, Maria speaking."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:01:22",
+      "text": "Hi Maria, this is Lena from Acme procurement. I'm calling about the three-year contract."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:03:23",
+      "text": "Thanks for calling, Lena. How can I help?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:42",
+      "text": "Procurement needs the price per seat to stay flat for three years. Annual increases are a deal-breaker for us."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:07:19",
+      "text": "Understood. Anything else on your list?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:08:37",
+      "text": "We also need net-60 payment terms."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:09:54",
+      "text": "Flat pricing for three years is possible if we agree on the volume. I'll come back to you this week."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:12:38",
+      "text": "Good. We are also asking Cargolytics for a final offer, so timing matters."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:14:33",
+      "text": "Understood. You'll have our answer by Friday."
+    }
+  ]
+}

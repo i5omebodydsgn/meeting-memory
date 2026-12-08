@@ -1,0 +1,78 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_e6e00603",
+  "calendar_event_id": "evt-7A3F06",
+  "title": "Chris Doyle — recruiter screen",
+  "started_at": "2025-05-06T10:00:00+02:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Tom Becker",
+    "email": "tom.becker@quillfield.io"
+  },
+  "invitees": [
+    "tom.becker@quillfield.io",
+    "chris.doyle.dev@gmail.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Tom Becker",
+      "email": "tom.becker@quillfield.io"
+    },
+    {
+      "display_name": "Chris Doyle",
+      "email": "chris.doyle@acme.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Tom Becker",
+      "start_sec": 4,
+      "text": "Hi Chris, thanks for applying for the Senior Backend Engineer role. Tell me a bit about yourself."
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 191.5,
+      "text": "Sure. I spent four years at Acme as a backend engineer on their routing platform."
+    },
+    {
+      "speaker": "Tom Becker",
+      "start_sec": 360.3,
+      "text": "Interesting, Acme is one of our customers. What did you work on there?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 510.5,
+      "text": "Mostly the service that assigns deliveries to drivers, in Go and Postgres."
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 651.4,
+      "text": "At Acme, procurement squeezed every vendor on price — I saw that from the inside."
+    },
+    {
+      "speaker": "Tom Becker",
+      "start_sec": 820.2,
+      "text": "Good to know. What are you looking for in your next role?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 961.1,
+      "text": "A smaller company where engineers talk to customers."
+    },
+    {
+      "speaker": "Tom Becker",
+      "start_sec": 1064.8,
+      "text": "And what are your salary expectations?"
+    },
+    {
+      "speaker": "Chris Doyle",
+      "start_sec": 1166.5,
+      "text": "Around ninety-five thousand euros a year."
+    },
+    {
+      "speaker": "Tom Becker",
+      "start_sec": 1268.3,
+      "text": "That's within our range. The next step is a technical interview with Ben and Erik."
+    }
+  ]
+}

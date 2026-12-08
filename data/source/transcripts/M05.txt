@@ -1,0 +1,9 @@
+Maria Santos: Hello, Maria speaking.
+Lena Fischer: Hi Maria, this is Lena from Acme procurement. I'm calling about the three-year contract.
+Maria Santos: Thanks for calling, Lena. How can I help?
+Lena Fischer: Procurement needs the price per seat to stay flat for three years. Annual increases are a deal-breaker for us.
+Maria Santos: Understood. Anything else on your list?
+Lena Fischer: We also need net-60 payment terms.
+Maria Santos: Flat pricing for three years is possible if we agree on the volume. I'll come back to you this week.
+Lena Fischer: Good. We are also asking Cargolytics for a final offer, so timing matters.
+Maria Santos: Understood. You'll have our answer by Friday.

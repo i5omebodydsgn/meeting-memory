@@ -1,0 +1,71 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_e9c4c1fe",
+  "calendar_event_id": "evt-0A1H15",
+  "title": "All-hands — 2024 kickoff",
+  "started_at": "2024-01-15T10:00:00+01:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "Helen Ward",
+    "email": "helen.ward@quillfield.io"
+  },
+  "invitees": [
+    "all@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Helen Ward",
+      "email": "helen.ward@quillfield.io"
+    },
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "David Chen",
+      "email": "david.chen@quillfield.io"
+    },
+    {
+      "display_name": "Julia Novak",
+      "email": "julia.novak@quillfield.io"
+    }
+  ],
+  "participant_count": 42,
+  "transcript": [
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 4,
+      "text": "Good morning, everyone, and welcome to 2024. Thank you for a strong year."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 294.8,
+      "text": "Our goal this year is simple: double the number of customers with more than two hundred seats."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 657.7,
+      "text": "One pricing update: list price goes up eight percent for new customers from March."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 966.4,
+      "text": "Existing customers keep their current price until renewal."
+    },
+    {
+      "speaker": "David Chen",
+      "start_sec": 1167,
+      "text": "On product: SSO on every plan, and our EU data center in Frankfurt is now live."
+    },
+    {
+      "speaker": "Julia Novak",
+      "start_sec": 1511.9,
+      "text": "And we start discovery on an analytics module. Several customers are asking for it."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1820.7,
+      "text": "Any questions, post them in the general channel and we'll answer this week."
+    }
+  ]
+}

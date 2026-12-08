@@ -1,0 +1,98 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_273b34c3",
+  "calendar_event_id": "evt-8D4M02",
+  "title": "Acme pilot kickoff",
+  "started_at": "2024-05-21T14:00:00+02:00",
+  "duration_sec": 2400,
+  "owner": {
+    "name": "Leo Brandt",
+    "email": "leo.brandt@quillfield.io"
+  },
+  "invitees": [
+    "leo.brandt@quillfield.io",
+    "ana.kowalska@quillfield.io",
+    "jonas.weber@acme.com",
+    "mark.obrien@acme.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Leo Brandt",
+      "email": "leo.brandt@quillfield.io"
+    },
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "display_name": "Jonas Weber",
+      "email": "jonas.weber@acme.com"
+    },
+    {
+      "display_name": "Mark O'Brien",
+      "email": "mark.obrien@acme.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 4,
+      "text": "Welcome to the pilot kickoff. Ana will be your customer success manager from today."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 159.3,
+      "text": "Hi everyone. My goal is simple: get the Hamburg team planning routes in the tool within two weeks."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 351,
+      "text": "Great. To confirm the commercial side: for the pilot we agreed on a flat fee of 2,000 euros a month for three months."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 587.9,
+      "text": "Correct, and that covers up to forty users in the Hamburg region."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 725.1,
+      "text": "If the pilot works, we will need a volume price for the full rollout, around three hundred seats."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 916.8,
+      "text": "Understood. We'll prepare a volume offer before the pilot review."
+    },
+    {
+      "speaker": "Mark O'Brien",
+      "start_sec": 1035.8,
+      "text": "SSO is set up on our side. We tested the login with five users yesterday."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1200.2,
+      "text": "Perfect. I'll run two training sessions next week, one for dispatchers and one for team leads."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1373.7,
+      "text": "What does success look like for you at the end of the pilot?"
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1519.9,
+      "text": "Daily use above seventy percent and at least ten percent less time spent on planning."
+    },
+    {
+      "speaker": "Jonas Weber",
+      "start_sec": 1684.3,
+      "text": "Those are the same numbers our CFO will look at."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1803.4,
+      "text": "Then I'll send you a weekly usage report, so there are no surprises."
+    }
+  ]
+}

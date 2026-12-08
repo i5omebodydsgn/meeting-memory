@@ -1,0 +1,93 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_ce9a8a17",
+  "calendar_event_id": "evt-6J1V73",
+  "title": "Harbor & Pine — onboarding",
+  "started_at": "2025-09-23T16:00:00+02:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Ana Kowalska",
+    "email": "ana.kowalska@quillfield.io"
+  },
+  "invitees": [
+    "ana.kowalska@quillfield.io",
+    "grace@harborandpine.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    },
+    {
+      "display_name": "Grace Liu",
+      "email": "grace@harborandpine.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 4,
+      "text": "Welcome to Quillfield, Grace. Today we cover admin setup, depots and training."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 125.4,
+      "text": "Thanks, Ana. We are ready to start."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 213.1,
+      "text": "First, I made you an admin account. Please log in and set your team roles."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 358.6,
+      "text": "Done. I can see the settings page now."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 447.8,
+      "text": "Next, depots. You can import them from a spreadsheet. I shared a template."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 577.3,
+      "text": "We have eleven depots. I will fill in the template this week."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 698.7,
+      "text": "Perfect. Check the addresses carefully, because route quality depends on them."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 812,
+      "text": "Understood. What about training for our 25 planners?"
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 901.3,
+      "text": "I suggest two live sessions of one hour each, and I will record them."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 1038.8,
+      "text": "That works. Most planners are free on Tuesday and Thursday."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1144.1,
+      "text": "Good. We will also have a weekly check-in during the first month."
+    },
+    {
+      "speaker": "Grace Liu",
+      "start_sec": 1265.5,
+      "text": "Same time each week would be best for us."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 1362.8,
+      "text": "I will send the invites today."
+    }
+  ]
+}

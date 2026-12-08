@@ -1,0 +1,73 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_21c57da1",
+  "calendar_event_id": "evt-3W9P61",
+  "title": "Acme discount approval",
+  "started_at": "2025-03-12T09:30:00+01:00",
+  "duration_sec": 1500,
+  "owner": {
+    "name": "Oliver Grant",
+    "email": "oliver.grant@quillfield.io"
+  },
+  "invitees": [
+    "oliver.grant@quillfield.io",
+    "rachel.kim@quillfield.io",
+    "ana.kowalska@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Rachel Kim",
+      "email": "rachel.kim@quillfield.io"
+    },
+    {
+      "display_name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 4,
+      "text": "Quick one on Acme. Acme wants a flat price for three years and twenty percent off."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 200.7,
+      "text": "What's the volume?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 313,
+      "text": "Three hundred seats, maybe more next year."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 425.3,
+      "text": "I can approve up to eighteen percent with a three-year term and a flat price."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 611.7,
+      "text": "Twenty percent only if they also buy the analytics module."
+    },
+    {
+      "speaker": "Ana Kowalska",
+      "start_sec": 746.6,
+      "text": "Usage in the pilot was strong, renewal risk is low."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 881.6,
+      "text": "Good. And net-60 is fine for an account this size."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1016.5,
+      "text": "Okay. I'll tell Maria she can offer eighteen, and twenty with analytics."
+    }
+  ]
+}

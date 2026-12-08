@@ -1,0 +1,14 @@
+TALKLOG EXPORT
+TITLE: Oliver / Leo 1:1
+DATE: 2024-08-20 16:00 CEST
+DURATION: 30 min
+RECORDED BY: Oliver Grant
+ATTENDEES: Oliver Grant, Leo Brandt
+
+[00:00:04] Oliver Grant: How are the DACH deals going?
+[00:02:34] Leo Brandt: Acme is the big one. The pilot review is in September.
+[00:05:49] Oliver Grant: If Acme asks for a discount, don't promise anything before talking to me.
+[00:09:31] Leo Brandt: Understood. Their CFO will join the review, so I expect a price conversation.
+[00:13:13] Oliver Grant: Fine. Listen, ask questions, and bring the numbers back to me.
+[00:16:28] Leo Brandt: Will do. I'd also like to talk about my targets for next year.
+[00:20:10] Oliver Grant: Let's do that next week, when the plan is final.

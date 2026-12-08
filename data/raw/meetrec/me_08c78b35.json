@@ -1,0 +1,73 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_08c78b35",
+  "calendar_event_id": "evt-0P5R92",
+  "title": "Helen <> Martin (Acme)",
+  "started_at": "2025-10-02T12:00:00+02:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "Helen Ward",
+    "email": "helen.ward@quillfield.io"
+  },
+  "invitees": [
+    "helen.ward@quillfield.io",
+    "martin.hale@acme.com"
+  ],
+  "participants": [
+    {
+      "display_name": "Helen Ward",
+      "email": "helen.ward@quillfield.io"
+    },
+    {
+      "display_name": "Martin Hale",
+      "email": "martin.hale@acme.com"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Martin Hale",
+      "start_sec": 4,
+      "text": "Thanks for meeting, Helen. I wanted to talk about where this partnership goes next."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 265.1,
+      "text": "Happy to. Your team has been one of our best references this year."
+    },
+    {
+      "speaker": "Martin Hale",
+      "start_sec": 510.9,
+      "text": "If you can commit to the analytics roadmap, our board will back a five-year partnership."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 787.3,
+      "text": "Analytics is our main investment for 2026. I can share the roadmap with your operations team."
+    },
+    {
+      "speaker": "Martin Hale",
+      "start_sec": 1078.9,
+      "text": "Good. Our people want delay reports by region before the summer."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1294.3,
+      "text": "If you take the analytics module, I'll make sure the pricing works for you."
+    },
+    {
+      "speaker": "Martin Hale",
+      "start_sec": 1555.4,
+      "text": "We're also talking to Cargolytics, just so you know."
+    },
+    {
+      "speaker": "Helen Ward",
+      "start_sec": 1740.2,
+      "text": "Understood. Let's make sure you don't need to."
+    },
+    {
+      "speaker": "Martin Hale",
+      "start_sec": 1909.8,
+      "text": "I'll ask Jonas to set up the next step with your team."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+David Chen: Thanks for joining, Nadia. This is our final conversation, and I want it to be relaxed.
+Nadia Haddad: Thank you, David. I am glad to be here.
+Priyanka Rao: Let's start with the team. We have six engineers, and we work in small groups.
+Nadia Haddad: That sounds good. How do you make decisions?
+David Chen: We write short design notes and discuss them in a weekly meeting.
+Priyanka Rao: Our values are simple. We are honest, we keep things small and we help each other.
+Nadia Haddad: I like that. What does growth look like here?
+Priyanka Rao: Each person has a growth plan, and we review it every quarter.
+Nadia Haddad: I would like to know about the analytics module. Is that where I would work?
+David Chen: Yes. The plan is a beta by September, and you would own the data pipeline for it.
+Nadia Haddad: That is exactly the work I want to do.
+David Chen: Great. We will give you a decision by the end of the week.
+Nadia Haddad: Thank you both. This was very helpful.

@@ -1,0 +1,62 @@
+{
+  "id": "no_de3b5fac",
+  "meeting_title": "Product sync — analytics module",
+  "start_local": "2024-06-04 11:00",
+  "tz_offset": "+02:00",
+  "length_min": 30,
+  "host_email": "julia.novak@quillfield.io",
+  "attendees": [
+    {
+      "name": "Julia Novak",
+      "email": "julia.novak@quillfield.io"
+    },
+    {
+      "name": "Erik Lund",
+      "email": "erik.lund@quillfield.io"
+    },
+    {
+      "name": "Ana Kowalska",
+      "email": "ana.kowalska@quillfield.io"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Julia Novak"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Let's review what we've heard from customers about analytics."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:03:17",
+      "text": "Acme keeps asking for route analytics; they'd pay extra for it."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:07:02",
+      "text": "What exactly do they want to see?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:09:56",
+      "text": "Delays by region and by driver, every morning."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:12:53",
+      "text": "Delays by region is easy. By driver needs new tracking data."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:16:38",
+      "text": "Let's start with regions and see if it sells."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:19:51",
+      "text": "I can have a prototype in four weeks."
+    }
+  ]
+}

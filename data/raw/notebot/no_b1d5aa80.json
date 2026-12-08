@@ -1,0 +1,92 @@
+{
+  "id": "no_b1d5aa80",
+  "meeting_title": "Novatek Retail — product demo",
+  "start_local": "2025-06-17 10:00",
+  "tz_offset": "+02:00",
+  "length_min": 40,
+  "host_email": "sam.okafor@quillfield.io",
+  "attendees": [
+    {
+      "name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    },
+    {
+      "name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "name": "Piotr Zielinski",
+      "email": "piotr.zielinski@novatek-retail.pl"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 2": "Sam Okafor"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Welcome, everyone. Sam will show how route planning works for store deliveries."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:02:34",
+      "text": "Thanks, Maria. I will start with a normal day. You load the store orders and the vans."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:05:55",
+      "text": "How many stops can it plan at once?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:07:45",
+      "text": "A few thousand. It balances the load and respects delivery windows for each store."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:10:36",
+      "text": "What if a store closes early on one day?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:12:36",
+      "text": "You change the window, and the plan updates in seconds."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:14:47",
+      "text": "Sorry, I'm on my phone and I joined late. Please carry on."
+    },
+    {
+      "speaker": "Speaker 3",
+      "t": "00:17:18",
+      "text": "We have budget for fifty seats in Q3."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:19:08",
+      "text": "That is good to hear. We can start with a pilot in two regions."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:21:59",
+      "text": "This is Kasia from Novatek finance — what's the price for fifty seats?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:24:39",
+      "text": "For fifty seats it's 44 euros per seat per month on an annual plan."
+    },
+    {
+      "speaker": "Speaker 4",
+      "t": "00:27:29",
+      "text": "Thank you. I will check that against our budget."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:29:30",
+      "text": "I will send the demo recording and a short setup guide after the call."
+    }
+  ]
+}

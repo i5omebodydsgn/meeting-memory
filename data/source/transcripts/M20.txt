@@ -1,0 +1,13 @@
+Ben Carter: Thanks for joining, Chris. Today we will do a system design exercise.
+Chris Doyle: Happy to. Please tell me the problem.
+Erik Lund: Design a service that assigns deliveries to drivers. It needs to handle peak load in the morning.
+Chris Doyle: I would first ask about scale. How many deliveries and drivers at peak?
+Ben Carter: About 50 thousand deliveries in one hour, and five thousand drivers.
+Chris Doyle: Then I would use Postgres for the main data and a queue for assignment requests.
+Erik Lund: Why a queue and not direct calls?
+Chris Doyle: A queue smooths the peaks, and we can retry failed jobs without losing orders.
+Ben Carter: How would you avoid giving one delivery to two drivers?
+Chris Doyle: I would lock the delivery row in the database and make the assignment step idempotent.
+Erik Lund: Nice. How would you test this service?
+Chris Doyle: Mostly unit tests on the assignment rules, and I would add load tests later.
+Ben Carter: Thanks, Chris. We will be in touch about next steps.

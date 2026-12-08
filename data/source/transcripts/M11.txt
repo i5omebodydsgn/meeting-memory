@@ -1,0 +1,13 @@
+Maria Santos: Welcome, everyone. Sam will show how route planning works for store deliveries.
+Sam Okafor: Thanks, Maria. I will start with a normal day. You load the store orders and the vans.
+Piotr Zielinski: How many stops can it plan at once?
+Sam Okafor: A few thousand. It balances the load and respects delivery windows for each store.
+Piotr Zielinski: What if a store closes early on one day?
+Sam Okafor: You change the window, and the plan updates in seconds.
+Kasia Nowak: Sorry, I'm on my phone and I joined late. Please carry on.
+Piotr Zielinski: We have budget for fifty seats in Q3.
+Maria Santos: That is good to hear. We can start with a pilot in two regions.
+Kasia Nowak: This is Kasia from Novatek finance — what's the price for fifty seats?
+Maria Santos: For fifty seats it's 44 euros per seat per month on an annual plan.
+Kasia Nowak: Thank you. I will check that against our budget.
+Sam Okafor: I will send the demo recording and a short setup guide after the call.

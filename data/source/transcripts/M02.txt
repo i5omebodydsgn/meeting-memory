@@ -1,0 +1,12 @@
+Leo Brandt: Welcome to the pilot kickoff. Ana will be your customer success manager from today.
+Ana Kowalska: Hi everyone. My goal is simple: get the Hamburg team planning routes in the tool within two weeks.
+Jonas Weber: Great. To confirm the commercial side: for the pilot we agreed on a flat fee of 2,000 euros a month for three months.
+Leo Brandt: Correct, and that covers up to forty users in the Hamburg region.
+Jonas Weber: If the pilot works, we will need a volume price for the full rollout, around three hundred seats.
+Leo Brandt: Understood. We'll prepare a volume offer before the pilot review.
+Mark O'Brien: SSO is set up on our side. We tested the login with five users yesterday.
+Ana Kowalska: Perfect. I'll run two training sessions next week, one for dispatchers and one for team leads.
+Jonas Weber: What does success look like for you at the end of the pilot?
+Ana Kowalska: Daily use above seventy percent and at least ten percent less time spent on planning.
+Jonas Weber: Those are the same numbers our CFO will look at.
+Ana Kowalska: Then I'll send you a weekly usage report, so there are no surprises.

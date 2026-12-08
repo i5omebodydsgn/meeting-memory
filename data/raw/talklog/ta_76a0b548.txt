@@ -1,0 +1,20 @@
+TALKLOG EXPORT
+TITLE: Engineering planning Q3
+DATE: 2025-07-01 11:00 CEST
+DURATION: 45 min
+RECORDED BY: Priyanka Rao
+ATTENDEES: David Chen, Priyanka Rao, Ben Carter, Erik Lund
+
+[00:00:04] David Chen: Thanks for joining. Let's plan Q3. First, the UK region launched in June.
+[00:03:03] Priyanka Rao: Yes, and that means Kestrel Bank can now move. Sales will call them this month.
+[00:06:25] David Chen: Good. We need to watch load in the new region closely.
+[00:09:02] Ben Carter: I set up dashboards and alerts last week. So far, everything looks stable.
+[00:12:01] David Chen: Next is SSO. What are the improvements?
+[00:14:03] Erik Lund: We are adding group mapping and a clearer error page. That should take three weeks.
+[00:17:24] Priyanka Rao: Customers have asked for both, so that is a good use of time.
+[00:20:23] David Chen: And the analytics module?
+[00:22:25] Priyanka Rao: The plan is a beta by September. Nadia is starting soon and will own the data pipeline.
+[00:26:09] David Chen: Good. Do we have enough people for on-call over the summer?
+[00:28:46] Ben Carter: With the new hire, we can have a rotation of five.
+[00:31:23] Erik Lund: I suggest weekly shifts and no more than one holiday week per person.
+[00:34:22] David Chen: Agreed. Priyanka, please write the schedule.

@@ -1,0 +1,83 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_a1bb7edf",
+  "calendar_event_id": "evt-3S5D08",
+  "title": "Sales pipeline review",
+  "started_at": "2025-04-08T10:00:00+02:00",
+  "duration_sec": 2700,
+  "owner": {
+    "name": "Oliver Grant",
+    "email": "oliver.grant@quillfield.io"
+  },
+  "invitees": [
+    "oliver.grant@quillfield.io",
+    "maria.santos@quillfield.io",
+    "leo.brandt@quillfield.io",
+    "sam.okafor@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Maria Santos",
+      "email": "maria.santos@quillfield.io"
+    },
+    {
+      "display_name": "Leo Brandt",
+      "email": "leo.brandt@quillfield.io"
+    },
+    {
+      "display_name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 4,
+      "text": "Let's go through the big deals. Maria, Acme first."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 201.2,
+      "text": "Procurement asked for a flat price for three years and net-60. I said yes to both in principle."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 544.7,
+      "text": "Acme should close this month at eighteen percent off with a three-year flat price."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 823.2,
+      "text": "And if they want analytics, can I go to twenty?"
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1036.7,
+      "text": "Only with analytics in the same contract."
+    },
+    {
+      "speaker": "Maria Santos",
+      "start_sec": 1214.3,
+      "text": "Kestrel Bank is still waiting for the UK region. They said the price is fine."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 1509.1,
+      "text": "Novatek Retail wants a demo in June for fifty seats."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 1722.5,
+      "text": "In the Nordics I have two new leads, both logistics companies."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1952.2,
+      "text": "Good. Let's review those next week."
+    }
+  ]
+}

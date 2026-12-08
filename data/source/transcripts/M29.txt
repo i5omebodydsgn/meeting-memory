@@ -1,0 +1,7 @@
+Julia Novak: Let's review what we've heard from customers about analytics.
+Ana Kowalska: Acme keeps asking for route analytics; they'd pay extra for it.
+Julia Novak: What exactly do they want to see?
+Ana Kowalska: Delays by region and by driver, every morning.
+Erik Lund: Delays by region is easy. By driver needs new tracking data.
+Julia Novak: Let's start with regions and see if it sells.
+Erik Lund: I can have a prototype in four weeks.

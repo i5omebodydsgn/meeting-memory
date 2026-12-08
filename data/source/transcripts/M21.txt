@@ -1,0 +1,13 @@
+Tom Becker: Thanks for joining, everyone. Let's discuss Chris Doyle for the backend role.
+Ben Carter: I liked him. His system design was very strong, and he explained his choices clearly.
+Erik Lund: I agree. The queue and locking ideas were solid.
+Priyanka Rao: What about weaknesses?
+Erik Lund: Testing. He was less sure about integration tests and test strategy.
+Ben Carter: That is something he can learn here. I do not see it as a blocker.
+Priyanka Rao: Fine. Tom, does the team agree on a hire?
+Tom Becker: Yes, it sounds like a unanimous yes from the interviewers.
+Priyanka Rao: Then my decision is to hire him.
+Tom Becker: For the offer, I think it would be around 95 thousand euros.
+Priyanka Rao: That works. I make the final call, so please prepare the offer.
+Tom Becker: I will send it tomorrow and call him to explain it.
+Ben Carter: I can set up a pairing session on testing for his first week.

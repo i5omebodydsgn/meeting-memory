@@ -1,0 +1,12 @@
+TALKLOG EXPORT
+TITLE: Sales team weekly
+DATE: 2025-02-18 10:01 CET
+DURATION: 29 min
+RECORDED BY: Sam Okafor
+ATTENDEES: Oliver Grant, Maria Santos, Leo Brandt, Sam Okafor
+
+[00:02:24] Maria Santos: Acme's CFO pushed back on [inaudible] percent; she mentioned Cargolytics at twenty-five.
+[00:07:00] Oliver Grant: Expected. Don't go below fifteen without talking to me.
+[00:10:41] Leo Brandt: I'm finishing the handover notes for Acme this week.
+[00:14:22] Sam Okafor: I have three demos this week, all small teams.
+[00:18:05] Oliver Grant: Good. Maria, keep me posted on Acme.

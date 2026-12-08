@@ -1,0 +1,17 @@
+TALKLOG EXPORT
+TITLE: Acme / Quillfield expansion
+DATE: 2026-04-15 10:02 CEST
+DURATION: 38 min
+RECORDED BY: Sam Okafor
+ATTENDEES: Maria Santos, Sam Okafor, Priya Nair, Jonas Weber, Dan Kowal
+
+[00:01:03] Dan Kowal: Yes, I'm an outside consultant for [inaudible] team.
+[00:03:14] Jonas Weber: We want to add a hundred and fifty seats in the Hamburg region.
+[00:06:26] Priya Nair: We will add them if the per-seat price stays at the 2025 level.
+[00:09:36] Dan Kowal: And the analytics module should cost no more than ten percent of the license.
+[00:12:59] Maria Santos: Same per-seat price for the new seats works for us. For analytics I can offer twelve percent.
+[00:16:57] Priya Nair: Twelve is acceptable. Send the paperwork.
+[00:19:06] Sam Okafor: For the new seats we'll reuse the SSO setup, so onboarding takes about a week.
+[00:22:41] Jonas Weber: Can the [inaudible] dashboards be ready for the summer peak?
+[00:25:15] Sam Okafor: Yes, if we get last year's delivery data by May.
+[00:27:52] Maria Santos: I'll send the [inaudible] form today.

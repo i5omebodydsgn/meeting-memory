@@ -1,0 +1,68 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_f269f08f",
+  "calendar_event_id": "evt-8P2L03",
+  "title": "Pricing committee: 2026 prices before the all-hands",
+  "started_at": "2026-03-03T15:00:00+01:00",
+  "duration_sec": 2400,
+  "owner": {
+    "name": "Rachel Kim",
+    "email": "rachel.kim@quillfield.io"
+  },
+  "invitees": [
+    "oliver.grant@quillfield.io",
+    "rachel.kim@quillfield.io",
+    "julia.novak@quillfield.io"
+  ],
+  "participants": [
+    {
+      "display_name": "Oliver Grant",
+      "email": "oliver.grant@quillfield.io"
+    },
+    {
+      "display_name": "Rachel Kim",
+      "email": "rachel.kim@quillfield.io"
+    },
+    {
+      "display_name": "Julia Novak",
+      "email": "julia.novak@quillfield.io"
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 4,
+      "text": "The proposal is a five percent increase to the list price from July."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 308.4,
+      "text": "Fine for new customers. Existing three-year deals like Acme keep their locked price."
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 612.8,
+      "text": "Agreed. Contracts win over the price list."
+    },
+    {
+      "speaker": "Julia Novak",
+      "start_sec": 818.9,
+      "text": "For analytics, we suggest pricing it at twelve percent of the license."
+    },
+    {
+      "speaker": "Oliver Grant",
+      "start_sec": 1104.4,
+      "text": "Customers will push for ten. Can sales go down to ten?"
+    },
+    {
+      "speaker": "Rachel Kim",
+      "start_sec": 1371,
+      "text": "Ten only for deals above four hundred seats. Otherwise twelve."
+    },
+    {
+      "speaker": "Julia Novak",
+      "start_sec": 1618.8,
+      "text": "I'll update the price list and the order forms."
+    }
+  ]
+}

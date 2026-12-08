@@ -1,0 +1,13 @@
+Priyanka Rao: Thanks for joining, Nadia. We will talk about data pipelines and then debug a slow query.
+Nadia Haddad: Sounds good. I am happy to start.
+Ben Carter: Tell us about a pipeline you built recently.
+Nadia Haddad: I built a pipeline for order events. It reads from a queue, cleans the data and writes to a warehouse every five minutes.
+Priyanka Rao: How did you handle bad records?
+Nadia Haddad: I sent them to a separate table with the error reason, so the team could fix them later.
+Ben Carter: Good. Here is a slow query. It takes 40 seconds on a table of ten million rows.
+Nadia Haddad: I would check the query plan first. I think there is a missing index on the date column.
+Ben Carter: Correct. What else would you look at?
+Nadia Haddad: I would check for a join that returns too many rows, and I would add a limit when testing.
+Priyanka Rao: Great. Do you have questions for us?
+Nadia Haddad: Yes. How does on-call work on your team?
+Priyanka Rao: We rotate weekly, with two people at a time, and we do not page at night for small issues.

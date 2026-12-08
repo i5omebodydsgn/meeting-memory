@@ -1,0 +1,97 @@
+{
+  "export_version": "2.3",
+  "recording_id": "me_3ad76bdd",
+  "calendar_event_id": "evt-2B6C30",
+  "title": "Kestrel Bank — security review",
+  "started_at": "2024-03-19T13:00:00+01:00",
+  "duration_sec": 1800,
+  "owner": {
+    "name": "Sam Okafor",
+    "email": "sam.okafor@quillfield.io"
+  },
+  "invitees": [
+    "sam.okafor@quillfield.io",
+    "leo.brandt@quillfield.io",
+    "sarah.lin@kestrelbank.co.uk"
+  ],
+  "participants": [
+    {
+      "display_name": "Sam Okafor",
+      "email": "sam.okafor@quillfield.io"
+    },
+    {
+      "display_name": "Leo Brandt",
+      "email": "leo.brandt@quillfield.io"
+    },
+    {
+      "display_name": "Sarah Lin",
+      "email": "sarah.lin@kestrelbank.co.uk"
+    },
+    {
+      "display_name": "iPhone (3)",
+      "email": null
+    }
+  ],
+  "transcript": [
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 4,
+      "text": "Thanks for joining, everyone. Today we cover SSO, audit logs and where your data is stored."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 142.9,
+      "text": "Sarah, you asked for this session after the first call, so please steer it."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 267.2,
+      "text": "Thanks, Leo. Our security lead should be on the line any minute."
+    },
+    {
+      "speaker": "iPhone (3)",
+      "start_sec": 377.1,
+      "text": "Owen here, from security. Sorry, I'm on my phone."
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 465.1,
+      "text": "No problem, Owen. Let's start with SSO. We support SAML and OIDC, and it works with Okta and Azure AD."
+    },
+    {
+      "speaker": "iPhone (3)",
+      "start_sec": 633,
+      "text": "Good. Can we get audit logs for every route change and every login?"
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 750.1,
+      "text": "Yes. Logs are kept for 12 months and you can export them to your own tools."
+    },
+    {
+      "speaker": "iPhone (3)",
+      "start_sec": 889,
+      "text": "And where is the data stored?"
+    },
+    {
+      "speaker": "Sam Okafor",
+      "start_sec": 968.3,
+      "text": "EU data is in Frankfurt. A UK region is on the roadmap, but there is no date yet."
+    },
+    {
+      "speaker": "Sarah Lin",
+      "start_sec": 1121.7,
+      "text": "Price is not the issue for us. Data residency is."
+    },
+    {
+      "speaker": "Leo Brandt",
+      "start_sec": 1217,
+      "text": "Understood. I will take that back to our product team and come back to you."
+    },
+    {
+      "speaker": "iPhone (3)",
+      "start_sec": 1348.6,
+      "text": "Please do. Until there is a UK region, we cannot move forward."
+    }
+  ]
+}

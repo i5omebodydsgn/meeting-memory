@@ -1,0 +1,13 @@
+TALKLOG EXPORT
+TITLE: All-hands — mid-year 2026
+DATE: 2026-06-02 16:00 CEST
+DURATION: 40 min
+RECORDED BY: Julia Novak
+ATTENDEES: Helen Ward, Oliver Grant, Julia Novak, David Chen and 51 others
+
+[00:00:04] Helen Ward: We're halfway through the year, so here's a quick update.
+[00:04:55] Oliver Grant: Acme added a hundred and fifty seats in April, our biggest expansion so far.
+[00:11:15] Oliver Grant: List prices go up five percent from July for new contracts.
+[00:16:28] Julia Novak: Analytics is now generally available, and twelve customers use it.
+[00:21:20] David Chen: We cut page load times in the planner by half.
+[00:26:11] Helen Ward: Thank you all. Enjoy the summer.

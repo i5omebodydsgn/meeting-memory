@@ -1,0 +1,12 @@
+Maria Santos: Thanks for making time, Sarah. Today I want to walk you through the proposal.
+Sarah Lin: Great. Please start with the scope.
+Maria Santos: It covers about 120 seats for the digital team. That includes SSO and audit logs.
+Sarah Lin: The feature list looks right for us.
+Maria Santos: We also include onboarding for your planners in the first month.
+Sarah Lin: Your price is fine. The blocker is that our data has to stay in the UK.
+Oliver Grant: We're opening a UK region in Q2 2025.
+Sarah Lin: That is helpful to know. We can't sign before it is live.
+Maria Santos: Then let's pause the proposal and revisit once the UK region is live.
+Sarah Lin: Agreed. Please send me a note when you have a firm date.
+Oliver Grant: We will. Thank you for being open with us, Sarah.
+Maria Santos: I will keep the proposal ready so we can restart quickly.

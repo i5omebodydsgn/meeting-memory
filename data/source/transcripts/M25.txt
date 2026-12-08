@@ -1,0 +1,13 @@
+Oliver Grant: Thanks for joining, Felix. I will play the COO of Brightway Freight. Maria will watch and ask questions.
+Felix Wagner: Great. Let's begin.
+Oliver Grant: I will be honest. I have seen many route tools, and they all promise savings. Why should I talk to you?
+Felix Wagner: Fair question. Can I ask how you plan routes today?
+Oliver Grant: Mostly in spreadsheets, and my dispatchers fix the problems by hand.
+Felix Wagner: How many hours per week does that take?
+Oliver Grant: Maybe sixty hours across the team.
+Felix Wagner: Then even a small saving pays back quickly. We could test it on one depot first.
+Oliver Grant: Your price looks too high for a company my size.
+Felix Wagner: I understand. Let's compare it with those sixty hours and the fuel you waste on bad routes. Then we can look at a smaller start.
+Oliver Grant: Okay, that is a reasonable answer.
+Maria Santos: Felix, how do you forecast your deals?
+Felix Wagner: I track each deal by the next step, the buyer's role and a date. I only count a deal when the buyer has agreed to a next meeting.

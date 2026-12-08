@@ -1,0 +1,17 @@
+TALKLOG EXPORT
+TITLE: Acme — pilot review
+DATE: 2024-09-10 15:00 CEST
+DURATION: 35 min
+RECORDED BY: Leo Brandt
+ATTENDEES: Leo Brandt, Ana Kowalska, Jonas Weber, Priya Nair
+
+[00:00:04] Ana Kowalska: Thanks for joining. The short version: daily use is at eighty-two percent and planning time is down fourteen percent.
+[00:03:43] Jonas Weber: The dispatchers in Hamburg don't want to go back to spreadsheets.
+[00:06:03] Priya Nair: The pilot numbers are good, but at list price the full rollout does not fit our 2025 budget.
+[00:09:32] Leo Brandt: What would make it fit?
+[00:11:20] Priya Nair: We would need something like twenty percent off for three hundred seats.
+[00:13:49] Leo Brandt: Let me take that to my VP. A multi-year term would make that much easier.
+[00:16:49] Priya Nair: We can consider two or three years, but I need the price to be predictable.
+[00:19:48] Jonas Weber: And we want the rollout to start in January.
+[00:21:48] Ana Kowalska: January works. We can reuse the Hamburg training plan for the other regions.
+[00:24:27] Leo Brandt: I'll come back with an offer for three hundred seats and a multi-year option before the end of October.

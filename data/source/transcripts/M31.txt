@@ -1,0 +1,13 @@
+David Chen: Thanks for joining. Let's plan Q3. First, the UK region launched in June.
+Priyanka Rao: Yes, and that means Kestrel Bank can now move. Sales will call them this month.
+David Chen: Good. We need to watch load in the new region closely.
+Ben Carter: I set up dashboards and alerts last week. So far, everything looks stable.
+David Chen: Next is SSO. What are the improvements?
+Erik Lund: We are adding group mapping and a clearer error page. That should take three weeks.
+Priyanka Rao: Customers have asked for both, so that is a good use of time.
+David Chen: And the analytics module?
+Priyanka Rao: The plan is a beta by September. Nadia is starting soon and will own the data pipeline.
+David Chen: Good. Do we have enough people for on-call over the summer?
+Ben Carter: With the new hire, we can have a rotation of five.
+Erik Lund: I suggest weekly shifts and no more than one holiday week per person.
+David Chen: Agreed. Priyanka, please write the schedule.

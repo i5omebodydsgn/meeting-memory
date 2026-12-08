@@ -1,0 +1,20 @@
+{
+  "company": "Quillfield",
+  "domain": "quillfield.io",
+  "allHandsInvite": "all@quillfield.io",
+  "employees": [
+    { "id": "helen", "name": "Helen Ward", "email": "helen.ward@quillfield.io", "title": "CEO", "team": "leadership", "exec": true },
+    { "id": "oliver", "name": "Oliver Grant", "email": "oliver.grant@quillfield.io", "title": "VP Sales", "team": "sales", "exec": true },
+    { "id": "rachel", "name": "Rachel Kim", "email": "rachel.kim@quillfield.io", "title": "CFO", "team": "finance", "exec": true },
+    { "id": "david", "name": "David Chen", "email": "david.chen@quillfield.io", "title": "CTO", "team": "engineering", "exec": true },
+    { "id": "maria", "name": "Maria Santos", "email": "maria.santos@quillfield.io", "title": "Account Executive", "team": "sales", "exec": false },
+    { "id": "leo", "name": "Leo Brandt", "email": "leo.brandt@quillfield.io", "title": "Account Executive", "team": "sales", "exec": false },
+    { "id": "sam", "name": "Sam Okafor", "email": "sam.okafor@quillfield.io", "title": "Sales Engineer", "team": "sales", "exec": false },
+    { "id": "ana", "name": "Ana Kowalska", "email": "ana.kowalska@quillfield.io", "title": "Customer Success Manager", "team": "cs", "exec": false },
+    { "id": "tom", "name": "Tom Becker", "email": "tom.becker@quillfield.io", "title": "Recruiter", "team": "people", "exec": false },
+    { "id": "priyanka", "name": "Priyanka Rao", "email": "priyanka.rao@quillfield.io", "title": "Engineering Manager", "team": "engineering", "exec": false },
+    { "id": "ben", "name": "Ben Carter", "email": "ben.carter@quillfield.io", "title": "Senior Engineer", "team": "engineering", "exec": false },
+    { "id": "erik", "name": "Erik Lund", "email": "erik.lund@quillfield.io", "title": "Engineer", "team": "engineering", "exec": false },
+    { "id": "julia", "name": "Julia Novak", "email": "julia.novak@quillfield.io", "title": "Product Manager", "team": "product", "exec": false }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "no_f1ae07d4",
+  "meeting_title": "Intro call",
+  "start_local": "2025-12-03 10:00",
+  "tz_offset": "+01:00",
+  "length_min": 25,
+  "host_email": "tom.becker@quillfield.io",
+  "attendees": [
+    {
+      "name": "Tom Becker",
+      "email": "tom.becker@quillfield.io"
+    },
+    {
+      "name": "Felix W.",
+      "email": "felix.w.sales@gmail.com"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Tom Becker"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Thanks for applying for the Account Executive role for DACH."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:01:32",
+      "text": "Thanks for calling, Tom. I'm happy to be here."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:02:53",
+      "text": "Please tell me a bit about yourself."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:06",
+      "text": "I'm Felix Wagner, I've been selling SaaS to logistics companies in Germany for six years."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:06:08",
+      "text": "That fits well. Why are you looking for a new role?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:07:42",
+      "text": "My current company is changing its focus, and I want a product I believe in."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:09:43",
+      "text": "Understood. What is your notice period?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:10:57",
+      "text": "Three months. I can talk to my manager about a shorter time if needed."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:12:51",
+      "text": "Good to know. Do you work in German and English?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:14:19",
+      "text": "Yes, I use both every day with customers."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:15:34",
+      "text": "The next step is a sales pitch exercise with Oliver and Maria."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:17:15",
+      "text": "Sounds good. What should I prepare?"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:18:28",
+      "text": "I will send details by email today. It takes about 45 minutes."
+    }
+  ]
+}

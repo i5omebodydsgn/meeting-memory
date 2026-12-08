@@ -1,0 +1,88 @@
+{
+  "id": "no_ce4e7b59",
+  "meeting_title": "Mia Sorensen — recruiter screen",
+  "start_local": "2026-10-27 11:00",
+  "tz_offset": "+01:00",
+  "length_min": 25,
+  "host_email": "tom.becker@quillfield.io",
+  "attendees": [
+    {
+      "name": "Tom Becker",
+      "email": "tom.becker@quillfield.io"
+    },
+    {
+      "name": "Mia Sorensen",
+      "email": "mia.sorensen@gmail.com"
+    }
+  ],
+  "speaker_map": {
+    "Speaker 1": "Tom Becker"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:04",
+      "text": "Thanks for joining, Mia. This is a short screen for the Account Executive DACH role."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:02:12",
+      "text": "Thanks, Tom. I'm excited about the role."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:03:29",
+      "text": "Tell me about your background in a few sentences."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:04:55",
+      "text": "I have five years in B2B software sales, mostly in the Nordics and in Germany."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:07:03",
+      "text": "Which languages do you use at work?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:08:20",
+      "text": "I speak German and Danish, and my English is fluent."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:09:53",
+      "text": "That is a good match for the DACH market."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:11:19",
+      "text": "Yes, and I enjoy working with logistics customers."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:12:37",
+      "text": "Let's talk about salary. What are your expectations?"
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:13:56",
+      "text": "I'm looking for a base around 70 thousand euros, plus a commission plan."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:15:50",
+      "text": "Thanks, that is helpful."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:17:07",
+      "text": "The next step is a conversation with Oliver, our VP Sales."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:18:47",
+      "text": "Great. I can do any day next week."
+    }
+  ]
+}

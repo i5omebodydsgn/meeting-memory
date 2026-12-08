@@ -1,0 +1,16 @@
+TALKLOG EXPORT
+TITLE: Acme QBR — Q4 2025
+DATE: 2025-11-04 14:00 CET
+DURATION: 45 min
+RECORDED BY: Ana Kowalska
+ATTENDEES: Ana Kowalska, Maria Santos, Jonas Weber, Lena Fischer
+
+[00:00:04] Ana Kowalska: Welcome to the Q4 review. All three hundred seats are active, and daily use is at seventy-eight percent.
+[00:05:28] Jonas Weber: The regions outside Hamburg took longer, but they are there now.
+[00:09:05] Lena Fischer: We're happy with the three-year price lock. It made the budget discussion very easy.
+[00:13:28] Maria Santos: Glad to hear it. What's next on your side for 2026?
+[00:17:05] Jonas Weber: Route analytics. Our managers want to see delays by region.
+[00:20:26] Lena Fischer: For the analytics module, we would want it bundled into the current price.
+[00:24:34] Maria Santos: Bundling is hard, but we can discuss a discount for the add-on.
+[00:28:26] Jonas Weber: Then send us a number before our budget planning in January.
+[00:32:03] Ana Kowalska: I'll also set up an analytics demo for your regional managers.

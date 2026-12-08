@@ -1,0 +1,44 @@
+{
+  "id": "no_a923bebe",
+  "meeting_title": "Recording",
+  "start_local": "2026-09-22 15:09",
+  "tz_offset": "+02:00",
+  "length_min": 21,
+  "host_email": "ana.kowalska@quillfield.io",
+  "attendees": null,
+  "speaker_map": {
+    "Speaker 1": "Ana Kowalska"
+  },
+  "segments": [
+    {
+      "speaker": "Speaker 1",
+      "t": "00:00:02",
+      "text": "Let's [inaudible] a short session where we compare the dashboard with their spreadsheets."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:02:41",
+      "text": "Good idea. No pricing questions from our side this [inaudible] The price is fine now; we just need more training."
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:06:27",
+      "text": "I'll book two training sessions in October."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:08:15",
+      "text": "Please include the new team leads from the hundred and fifty seats we added"
+    },
+    {
+      "speaker": "Speaker 1",
+      "t": "00:11:03",
+      "text": "Will do. I'll send the invites tomorrow."
+    },
+    {
+      "speaker": "Speaker 2",
+      "t": "00:12:50",
+      "text": "Thanks, Ana."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+TALKLOG EXPORT
+TITLE: Chris Doyle — debrief
+DATE: 2025-05-15 16:00 CEST
+DURATION: 30 min
+RECORDED BY: Tom Becker
+ATTENDEES: Tom Becker, Priyanka Rao, Ben Carter, Erik Lund
+
+[00:00:04] Tom Becker: Thanks for joining, everyone. Let's discuss Chris Doyle for the backend role.
+[00:02:02] Ben Carter: I liked him. His system design was very strong, and he explained his choices clearly.
+[00:04:24] Erik Lund: I agree. The queue and locking ideas were solid.
+[00:05:59] Priyanka Rao: What about weaknesses?
+[00:07:24] Erik Lund: Testing. He was less sure about integration tests and test strategy.
+[00:09:15] Ben Carter: That is something he can learn here. I do not see it as a blocker.
+[00:11:37] Priyanka Rao: Fine. Tom, does the team agree on a hire?
+[00:13:11] Tom Becker: Yes, it sounds like a unanimous yes from the interviewers.
+[00:14:54] Priyanka Rao: Then my decision is to hire him.
+[00:16:19] Tom Becker: For the offer, I think it would be around 95 thousand euros.
+[00:18:18] Priyanka Rao: That works. I make the final call, so please prepare the offer.
+[00:20:16] Tom Becker: I will send it tomorrow and call him to explain it.
+[00:22:07] Ben Carter: I can set up a pairing session on testing for his first week.

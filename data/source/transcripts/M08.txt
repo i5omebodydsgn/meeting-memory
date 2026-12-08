@@ -1,0 +1,11 @@
+Maria Santos: Thanks, everyone. Dan, welcome. You're helping Acme with the vendor review, right?
+Dan Kowal: Yes, I'm an outside consultant for Priya's team.
+Jonas Weber: We want to add a hundred and fifty seats in the Hamburg region.
+Priya Nair: We will add them if the per-seat price stays at the 2025 level.
+Dan Kowal: And the analytics module should cost no more than ten percent of the license.
+Maria Santos: Same per-seat price for the new seats works for us. For analytics I can offer twelve percent.
+Priya Nair: Twelve is acceptable. Send the paperwork.
+Sam Okafor: For the new seats we'll reuse the SSO setup, so onboarding takes about a week.
+Jonas Weber: Can the analytics dashboards be ready for the summer peak?
+Sam Okafor: Yes, if we get last year's delivery data by May.
+Maria Santos: I'll send the order form today.

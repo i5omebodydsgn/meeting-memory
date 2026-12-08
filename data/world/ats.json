@@ -1,0 +1,12 @@
+{
+  "requisitions": [
+    { "id": "R-101", "title": "Senior Backend Engineer", "recruiter": "tom", "hiringTeam": ["tom", "priyanka", "ben", "erik", "david"] },
+    { "id": "R-102", "title": "Account Executive, DACH", "recruiter": "tom", "hiringTeam": ["tom", "oliver", "maria"] }
+  ],
+  "candidates": [
+    { "id": "c-chris", "name": "Chris Doyle", "emails": ["chris.doyle.dev@gmail.com"], "requisition": "R-101" },
+    { "id": "c-nadia", "name": "Nadia Haddad", "emails": ["nadia.haddad@outlook.com"], "requisition": "R-101" },
+    { "id": "c-felix", "name": "Felix Wagner", "emails": ["felix.wagner@web.de"], "requisition": "R-102" },
+    { "id": "c-mia", "name": "Mia Sorensen", "emails": ["mia.sorensen@gmail.com"], "requisition": "R-102" }
+  ]
+}
